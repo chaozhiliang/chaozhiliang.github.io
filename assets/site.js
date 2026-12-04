@@ -1,0 +1,1 @@
+const filter=document.querySelector('#filter');if(filter)filter.addEventListener('change',()=>document.querySelectorAll('[data-category]').forEach(card=>card.hidden=filter.value!=='All'&&card.dataset.category!==filter.value));
