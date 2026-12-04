@@ -508,7 +508,9 @@
         "text": "模块化工具、可调夹具、气动回路及参数化机器人程序。TRL 5–6 原型；电池模组工艺时间减少 41.86%。",
         "linkLabel": "",
         "category": "机器人技术"
-      }
+      },
+      "id": "ev-battery",
+      "media": []
     },
     {
       "title": "Permanent-magnet motor disassembly",
@@ -522,7 +524,9 @@
         "text": "解析及有限元磁力模型、神经网络力预测、机器人铜线圈铣削与过盈配合零件拆卸。",
         "linkLabel": "观看演示",
         "category": "机器人技术"
-      }
+      },
+      "id": "pm-motor",
+      "media": []
     },
     {
       "title": "Industrial welding automation",
@@ -536,7 +540,9 @@
         "text": "独立设计15米专利硅钢焊接生产线，采用 GD&T。简历记录焊接成功率约99%、四年无故障运行及日产两吨。",
         "linkLabel": "",
         "category": "自动化"
-      }
+      },
+      "id": "welding",
+      "media": []
     },
     {
       "title": "Construction robotics",
@@ -550,7 +556,9 @@
         "text": "机械开发、有限元／流体仿真与原型验证。参与涂胶机器人（TRL 8）、运输机器人（TRL 9）及液压机械臂（TRL 6）开发。",
         "linkLabel": "",
         "category": "机械设计"
-      }
+      },
+      "id": "construction",
+      "media": []
     }
   ]
 }
