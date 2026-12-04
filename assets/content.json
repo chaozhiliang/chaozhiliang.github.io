@@ -510,7 +510,8 @@
         "category": "机器人技术"
       },
       "id": "ev-battery",
-      "media": []
+      "media": [],
+      "area": "research"
     },
     {
       "title": "Permanent-magnet motor disassembly",
@@ -535,7 +536,8 @@
             "title": "观看演示"
           }
         }
-      ]
+      ],
+      "area": "research"
     },
     {
       "title": "Industrial welding automation",
@@ -551,7 +553,8 @@
         "category": "自动化"
       },
       "id": "welding",
-      "media": []
+      "media": [],
+      "area": "engineering"
     },
     {
       "title": "Construction robotics",
@@ -567,7 +570,8 @@
         "category": "机械设计"
       },
       "id": "construction",
-      "media": []
+      "media": [],
+      "area": "engineering"
     }
   ]
 }
