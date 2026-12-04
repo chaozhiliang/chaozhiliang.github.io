@@ -499,14 +499,14 @@
     {
       "title": "EV battery disassembly",
       "text": "Modular tools, adjustable fixtures, pneumatic circuits and parameterised robot routines. TRL 5–6 demonstrators; battery module process time reduced by 41.86%.",
-      "link": "project-ev-battery.html",
-      "linkLabel": "Open project →",
+      "link": "",
+      "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "电动汽车电池拆解",
         "text": "模块化工具、可调夹具、气动回路及参数化机器人程序。TRL 5–6 原型；电池模组工艺时间减少 41.86%。",
-        "linkLabel": "进入项目 →",
+        "linkLabel": "",
         "category": "机器人技术"
       },
       "id": "ev-battery",
@@ -515,14 +515,14 @@
     {
       "title": "Permanent-magnet motor disassembly",
       "text": "Analytical and finite-element magnetic force models, neural-network force prediction, robotic copper-coil milling and press-fit component removal.",
-      "link": "project-pm-motor.html",
-      "linkLabel": "Open project →",
+      "link": "",
+      "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
         "text": "解析及有限元磁力模型、神经网络力预测、机器人铜线圈铣削与过盈配合零件拆卸。",
-        "linkLabel": "进入项目 →",
+        "linkLabel": "",
         "category": "机器人技术"
       },
       "id": "pm-motor",
@@ -540,14 +540,14 @@
     {
       "title": "Industrial welding automation",
       "text": "Independently designed a patented 15-metre silicon steel welding line using GD&T. CV reports approximately 99% welding success, four years of fault-free operation and two tonnes/day output.",
-      "link": "project-welding.html",
-      "linkLabel": "Open project →",
+      "link": "",
+      "linkLabel": "",
       "image": "",
       "category": "Automation",
       "zh": {
         "title": "工业焊接自动化",
         "text": "独立设计15米专利硅钢焊接生产线，采用 GD&T。简历记录焊接成功率约99%、四年无故障运行及日产两吨。",
-        "linkLabel": "进入项目 →",
+        "linkLabel": "",
         "category": "自动化"
       },
       "id": "welding",
@@ -556,14 +556,14 @@
     {
       "title": "Construction robotics",
       "text": "Mechanical development, FEA/CFD and prototype validation. Contributed to adhesive robots (TRL 8), transport robots (TRL 9) and a hydraulic arm (TRL 6).",
-      "link": "project-construction.html",
-      "linkLabel": "Open project →",
+      "link": "",
+      "linkLabel": "",
       "image": "",
       "category": "Mechanical design",
       "zh": {
         "title": "建筑机器人",
         "text": "机械开发、有限元／流体仿真与原型验证。参与涂胶机器人（TRL 8）、运输机器人（TRL 9）及液压机械臂（TRL 6）开发。",
-        "linkLabel": "进入项目 →",
+        "linkLabel": "",
         "category": "机械设计"
       },
       "id": "construction",
