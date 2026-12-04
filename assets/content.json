@@ -3,7 +3,7 @@
     "index": {
       "label": "Home ",
       "title": "Robotics for intelligent and circular manufacturing",
-      "subtitle": "Research • Engineering • Technology translation",
+      "subtitle": "Chaozhi Liang, PhD | Robotics researcher & engineer",
       "intro": "I am a robotics researcher and engineer at the University of Birmingham, developing intelligent robotic systems that bridge research, industrial engineering and commercialisation.",
       "sections": [
         {
@@ -17,12 +17,24 @@
             "text": "智能操作 · 多机器人系统 · 机器人拆解 · 循环制造",
             "linkLabel": "探索科研"
           }
+        },
+        {
+          "title": "Engineering experience",
+          "text": "Mechanical design, modelling, robotic integration and validation of TRL 5–6 disassembly systems.",
+          "link": "engineering.html",
+          "linkLabel": "View portfolio",
+          "image": "",
+          "zh": {
+            "title": "工程经验",
+            "text": "机械设计、建模、机器人集成及 TRL 5–6 拆解系统验证。",
+            "linkLabel": "查看作品集"
+          }
         }
       ],
       "zh": {
         "label": "首页",
         "title": "面向智能制造与循环制造的机器人技术",
-        "subtitle": "科研 · 工程 · 技术转化",
+        "subtitle": "梁朝智 博士 | 机器人研究与工程",
         "intro": "我在英国伯明翰大学从事机器人研究与工程开发，致力于构建连接学术研究、工业工程与技术商业化的智能机器人系统。"
       }
     },
@@ -32,6 +44,18 @@
       "subtitle": "Robotic systems, automation and mechanical design",
       "intro": "Explore selected projects across industrial robotics, manufacturing automation and mechanical engineering.",
       "sections": [
+        {
+          "title": "Technical skills",
+          "text": "SolidWorks, Siemens NX, CATIA, GD&T, ANSYS, COMSOL, FEA, CFD, magnetics, MATLAB, C++, Python, KUKA, Techman, Stäubli, ROS, RoboDK, Beckhoff PLC, force/torque sensing and compliant control.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "技术技能",
+            "text": "SolidWorks、Siemens NX、CATIA、GD&T、ANSYS、COMSOL、有限元、流体及磁场仿真、MATLAB、C++、Python、KUKA、Techman、Stäubli、ROS、RoboDK、Beckhoff PLC、力矩传感与柔顺控制。",
+            "linkLabel": ""
+          }
+        },
         {
           "title": "Interactive engineering models",
           "text": "CAD and simulation visualisations will be added when suitable public-release assets are available.",
@@ -145,14 +169,74 @@
           }
         },
         {
-          "title": "Patents",
-          "text": "A verified list of public patent records will be added separately.",
+          "title": "Selected patent applications",
+          "text": "Casing removal tool — WO2025172717; automated welding assembly line — CN202210980855.X; adaptive adhesive-sprayer — CN202110181087.7; hydraulic suspension chassis — CN202110228744.9; parallel suspension — CN202010448243.7.",
           "link": "",
           "linkLabel": "",
           "image": "",
           "zh": {
-            "title": "专利",
-            "text": "经核实的公开专利清单将另行补充。",
+            "title": "代表性专利申请",
+            "text": "外壳拆卸工具 WO2025172717；自动焊接生产线 CN202210980855.X；自适应喷胶机构 CN202110181087.7；液压悬架底盘 CN202110228744.9；并联悬架 CN202010448243.7。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "Robotic disassembly of permanent magnet electric motors",
+          "text": "Liang, C. and Pham, D.T. (2025). Royal Society Open Science, 12(3), 241590.",
+          "link": "https://doi.org/10.1098/rsos.241590",
+          "linkLabel": "Read paper",
+          "image": "",
+          "zh": {
+            "title": "永磁电机机器人拆解",
+            "text": "Liang, C. and Pham, D.T. (2025). Royal Society Open Science, 12(3), 241590.",
+            "linkLabel": "阅读论文"
+          }
+        },
+        {
+          "title": "An experimental robotic cell for the disassembly of electric vehicle battery modules",
+          "text": "Liang, C. et al. (2025). Journal of Remanufacturing, 15(2), 381–410.",
+          "link": "https://doi.org/10.1007/s13243-025-00156-9",
+          "linkLabel": "Read paper",
+          "image": "",
+          "zh": {
+            "title": "电动汽车电池模组拆解实验机器人工作站",
+            "text": "Liang, C. et al. (2025). Journal of Remanufacturing, 15(2), 381–410.",
+            "linkLabel": "阅读论文"
+          }
+        },
+        {
+          "title": "Digital Twin with Model Predictive Control for Screw Unfastening by Robots",
+          "text": "Gbadebo, A. et al. (2026). Automation, 7(1), 20.",
+          "link": "https://doi.org/10.3390/automation7010020",
+          "linkLabel": "Read paper",
+          "image": "",
+          "zh": {
+            "title": "基于数字孪生与模型预测控制的机器人螺丝拆卸",
+            "text": "Gbadebo, A. et al. (2026). Automation, 7(1), 20.",
+            "linkLabel": "阅读论文"
+          }
+        },
+        {
+          "title": "Towards autonomous triaging for end-of-life EV components",
+          "text": "Li, R. et al. (2026). Cleaner Logistics and Supply Chain, 100348.",
+          "link": "https://doi.org/10.1016/j.clscn.2026.100348",
+          "linkLabel": "Read paper",
+          "image": "",
+          "zh": {
+            "title": "退役电动汽车零部件自主分拣",
+            "text": "Li, R. et al. (2026). Cleaner Logistics and Supply Chain, 100348.",
+            "linkLabel": "阅读论文"
+          }
+        },
+        {
+          "title": "Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control",
+          "text": "Parnada, A. et al. (2026). IEEE CASE.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "面向柔顺强化学习机器人控制的扰动增强仿真与虚实迁移",
+            "text": "Parnada, A. et al. (2026). IEEE CASE.",
             "linkLabel": ""
           }
         }
@@ -205,6 +289,30 @@
             "text": "探索工业验证与部署路径。",
             "linkLabel": ""
           }
+        },
+        {
+          "title": "EPSRC Impact Acceleration Account",
+          "text": "£75,000 | Co-Investigator and Technical Lead | Mar 2025 – Sep 2026.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "EPSRC 影响力加速项目",
+            "text": "7.5万英镑 | 共同研究人员及技术负责人 | 2025.03–2026.09。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "International automation delivery",
+          "text": "Bespoke robotics and automation equipment, technical specifications and cross-border delivery.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "国际自动化交付",
+            "text": "定制机器人与自动化设备、技术规格制定及跨境交付。",
+            "linkLabel": ""
+          }
         }
       ],
       "zh": {
@@ -221,26 +329,50 @@
       "intro": "",
       "sections": [
         {
-          "title": "PhD in Mechanical Engineering",
-          "text": "University of Birmingham",
+          "title": "PhD in Mechanical Engineering (Robotics)",
+          "text": "University of Birmingham | Nov 2021 – May 2025. Thesis: Robotic Disassembly of a Permanent Magnet DC Brushless Motor.",
           "link": "",
           "linkLabel": "",
           "image": "",
           "zh": {
-            "title": "机械工程博士",
-            "text": "英国伯明翰大学",
+            "title": "机械工程博士（机器人）",
+            "text": "英国伯明翰大学 | 2021.11–2025.05。论文：永磁直流无刷电机机器人拆解。",
             "linkLabel": ""
           }
         },
         {
-          "title": "MEng in Mechanical Engineering",
-          "text": "University of Birmingham · 2019",
+          "title": "MSc in Advanced Mechanical Engineering (Distinction)",
+          "text": "University of Birmingham | 2018–2019",
           "link": "",
           "linkLabel": "",
           "image": "",
           "zh": {
-            "title": "机械工程硕士（MEng）",
-            "text": "英国伯明翰大学 · 2019",
+            "title": "高级机械工程硕士（优秀等级）",
+            "text": "英国伯明翰大学 | 2018–2019",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "BEng (Hons) Automotive Engineering (First Class)",
+          "text": "Coventry University | 2014–2018",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "汽车工程学士（一等荣誉）",
+            "text": "考文垂大学 | 2014–2018",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "BEng in Mechanical Engineering",
+          "text": "Guilin University of Electronic Technology | 2014–2018",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "机械工程学士",
+            "text": "桂林电子科技大学 | 2014–2018",
             "linkLabel": ""
           }
         },
@@ -293,6 +425,66 @@
             "text": "公开版简历及经核实的职业联系方式将另行补充。",
             "linkLabel": ""
           }
+        },
+        {
+          "title": "Research Associate / Project Lead",
+          "text": "University of Birmingham | Mar 2023 – Feb 2025. Technical lead for robotic disassembly prototypes and validation.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "研究助理／项目负责人",
+            "text": "英国伯明翰大学 | 2023.03–2025.02。负责机器人拆解原型与验证。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "Mechanical Engineer",
+          "text": "Bright Dream Robotics | Oct 2019 – Mar 2021. Construction robot mechanical development, FEA/CFD, assembly and testing.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "机械工程师",
+            "text": "博智林机器人 | 2019.10–2021.03。建筑机器人机械开发、有限元与流体仿真、装配及测试。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "Mechanical Engineer & Co-founder",
+          "text": "Automatic Welding Ltd | Apr 2021 – present. Automated silicon steel welding line development.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "机械工程师兼联合创始人",
+            "text": "Automatic Welding Ltd | 2021.04 至今。硅钢自动焊接生产线开发。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "CTO & Co-founder",
+          "text": "Prototype0 Technology Ltd | May 2025 – present. Bespoke robotics and automation solutions.",
+          "link": "",
+          "linkLabel": "",
+          "image": "",
+          "zh": {
+            "title": "技术负责人兼联合创始人",
+            "text": "Prototype0 Technology Ltd | 2025.05 至今。定制机器人及自动化解决方案。",
+            "linkLabel": ""
+          }
+        },
+        {
+          "title": "Professional email",
+          "text": "c.liang@bham.ac.uk",
+          "link": "mailto:c.liang@bham.ac.uk",
+          "linkLabel": "Email",
+          "image": "",
+          "zh": {
+            "title": "工作邮箱",
+            "text": "c.liang@bham.ac.uk",
+            "linkLabel": "发送邮件"
+          }
         }
       ],
       "zh": {
@@ -306,56 +498,56 @@
   "projects": [
     {
       "title": "EV battery disassembly",
-      "text": "Research into safe robotic access and disassembly of electric vehicle batteries.",
+      "text": "Modular tools, adjustable fixtures, pneumatic circuits and parameterised robot routines. TRL 5–6 demonstrators; battery module process time reduced by 41.86%.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "电动汽车电池拆解",
-        "text": "研究电动汽车电池的安全机器人接入与拆解。",
+        "text": "模块化工具、可调夹具、气动回路及参数化机器人程序。TRL 5–6 原型；电池模组工艺时间减少 41.86%。",
         "linkLabel": "",
         "category": "机器人技术"
       }
     },
     {
       "title": "Permanent-magnet motor disassembly",
-      "text": "Dual-robot systems for component recovery and remanufacturing.",
+      "text": "Analytical and finite-element magnetic force models, neural-network force prediction, robotic copper-coil milling and press-fit component removal.",
       "link": "https://youtu.be/d4lD0FRIbjE",
       "linkLabel": "Watch demonstration",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
-        "text": "面向零部件回收与再制造的双机器人系统。",
+        "text": "解析及有限元磁力模型、神经网络力预测、机器人铜线圈铣削与过盈配合零件拆卸。",
         "linkLabel": "观看演示",
         "category": "机器人技术"
       }
     },
     {
       "title": "Industrial welding automation",
-      "text": "Automated manufacturing equipment and process integration.",
+      "text": "Independently designed a patented 15-metre silicon steel welding line using GD&T. CV reports approximately 99% welding success, four years of fault-free operation and two tonnes/day output.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Automation",
       "zh": {
         "title": "工业焊接自动化",
-        "text": "自动化制造设备与工艺集成。",
+        "text": "独立设计15米专利硅钢焊接生产线，采用 GD&T。简历记录焊接成功率约99%、四年无故障运行及日产两吨。",
         "linkLabel": "",
         "category": "自动化"
       }
     },
     {
       "title": "Construction robotics",
-      "text": "Mechanical systems and robotic solutions for construction applications.",
+      "text": "Mechanical development, FEA/CFD and prototype validation. Contributed to adhesive robots (TRL 8), transport robots (TRL 9) and a hydraulic arm (TRL 6).",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Mechanical design",
       "zh": {
         "title": "建筑机器人",
-        "text": "面向建筑应用的机械系统与机器人解决方案。",
+        "text": "机械开发、有限元／流体仿真与原型验证。参与涂胶机器人（TRL 8）、运输机器人（TRL 9）及液压机械臂（TRL 6）开发。",
         "linkLabel": "",
         "category": "机械设计"
       }
