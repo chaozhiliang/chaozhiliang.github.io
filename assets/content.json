@@ -1,0 +1,213 @@
+{
+  "pages": {
+    "index": {
+      "label": "Home",
+      "title": "Robotics for intelligent and circular manufacturing",
+      "subtitle": "Research • Engineering • Technology translation",
+      "intro": "I am a robotics researcher and engineer at the University of Birmingham, developing intelligent robotic systems that bridge research, industrial engineering and commercialisation.",
+      "sections": [
+        {
+          "title": "Research interests",
+          "text": "Intelligent manipulation · Multi-robot systems · Robotic disassembly · Circular manufacturing",
+          "link": "research.html",
+          "linkLabel": "Explore research",
+          "image": ""
+        }
+      ]
+    },
+    "engineering": {
+      "label": "Engineering Portfolio",
+      "title": "Engineering portfolio",
+      "subtitle": "Robotic systems, automation and mechanical design",
+      "intro": "Explore selected projects across industrial robotics, manufacturing automation and mechanical engineering.",
+      "sections": [
+        {
+          "title": "Interactive engineering models",
+          "text": "CAD and simulation visualisations will be added when suitable public-release assets are available.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    },
+    "research": {
+      "label": "Research",
+      "title": "Research",
+      "subtitle": "Industrial robotics and intelligent manufacturing",
+      "intro": "My research focuses on intelligent robotic manipulation and automation for complex industrial tasks, with particular emphasis on disassembly and circular manufacturing.",
+      "sections": [
+        {
+          "title": "Intelligent manipulation",
+          "text": "Robotic interaction with complex physical environments.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Multi-robot systems",
+          "text": "Coordinated robotic tasks and system integration.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Circular manufacturing",
+          "text": "Robotic disassembly for component recovery, reuse and remanufacturing.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Digital manufacturing",
+          "text": "Digital models, simulation and intelligent automation.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    },
+    "publications": {
+      "label": "Publications & Patents",
+      "title": "Publications & patents",
+      "subtitle": "Selected research outputs",
+      "intro": "",
+      "sections": [
+        {
+          "title": "Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing",
+          "text": "Automation, 2026, 7(6), 200.",
+          "link": "https://www.mdpi.com/2673-4052/7/6/200",
+          "linkLabel": "Read paper",
+          "image": ""
+        },
+        {
+          "title": "Demonstration video",
+          "text": "Robotic disassembly demonstration.",
+          "link": "https://youtu.be/d4lD0FRIbjE",
+          "linkLabel": "Watch demonstration",
+          "image": ""
+        },
+        {
+          "title": "Patents",
+          "text": "A verified list of public patent records will be added separately.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    },
+    "commercialisation": {
+      "label": "Commercialisation",
+      "title": "Technology commercialisation",
+      "subtitle": "From research prototypes to industrial applications",
+      "intro": "My work bridges academic robotics research and practical industrial needs through market discovery, prototype development and technology transfer.",
+      "sections": [
+        {
+          "title": "Industry engagement",
+          "text": "Understanding operational challenges and evaluating opportunities for automation.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Prototype development",
+          "text": "Translating research concepts into demonstrable robotic systems.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Technology transfer",
+          "text": "Exploring pathways towards industrial validation and deployment.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    },
+    "education": {
+      "label": "Education & Teaching",
+      "title": "Education & teaching",
+      "subtitle": "Mechanical engineering and robotics",
+      "intro": "",
+      "sections": [
+        {
+          "title": "PhD in Mechanical Engineering",
+          "text": "University of Birmingham",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "MEng in Mechanical Engineering",
+          "text": "University of Birmingham · 2019",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Teaching and supervision",
+          "text": "Mechanical engineering teaching, robotics research and student project supervision.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    },
+    "contact": {
+      "label": "CV & Contact",
+      "title": "CV & contact",
+      "subtitle": "Research Fellow · University of Birmingham",
+      "intro": "",
+      "sections": [
+        {
+          "title": "Professional affiliation",
+          "text": "Research Fellow\nUniversity of Birmingham, United Kingdom",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        },
+        {
+          "title": "Curriculum vitae",
+          "text": "A public CV and verified professional contact links will be added separately.",
+          "link": "",
+          "linkLabel": "",
+          "image": ""
+        }
+      ]
+    }
+  },
+  "projects": [
+    {
+      "title": "EV battery disassembly",
+      "text": "Research into safe robotic access and disassembly of electric vehicle batteries.",
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "category": "Robotics"
+    },
+    {
+      "title": "Permanent-magnet motor disassembly",
+      "text": "Dual-robot systems for component recovery and remanufacturing.",
+      "link": "https://youtu.be/d4lD0FRIbjE",
+      "linkLabel": "Watch demonstration",
+      "image": "",
+      "category": "Robotics"
+    },
+    {
+      "title": "Industrial welding automation",
+      "text": "Automated manufacturing equipment and process integration.",
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "category": "Automation"
+    },
+    {
+      "title": "Construction robotics",
+      "text": "Mechanical systems and robotic solutions for construction applications.",
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "category": "Mechanical design"
+    }
+  ]
+}
