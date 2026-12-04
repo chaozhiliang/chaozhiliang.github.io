@@ -11,9 +11,20 @@
           "text": "Intelligent manipulation · Multi-robot systems · Robotic disassembly · Circular manufacturing",
           "link": "research.html",
           "linkLabel": "Explore research",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "研究方向",
+            "text": "智能操作 · 多机器人系统 · 机器人拆解 · 循环制造",
+            "linkLabel": "探索科研"
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "首页",
+        "title": "面向智能制造与循环制造的机器人技术",
+        "subtitle": "科研 · 工程 · 技术转化",
+        "intro": "我在英国伯明翰大学从事机器人研究与工程开发，致力于构建连接学术研究、工业工程与技术商业化的智能机器人系统。"
+      }
     },
     "engineering": {
       "label": "Engineering Portfolio",
@@ -26,9 +37,20 @@
           "text": "CAD and simulation visualisations will be added when suitable public-release assets are available.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "交互式工程模型",
+            "text": "待具备可公开发布的模型资源后，将加入 CAD 和仿真可视化。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "工程作品集",
+        "title": "工程作品集",
+        "subtitle": "机器人系统、自动化与机械设计",
+        "intro": "探索工业机器人、制造自动化及机械工程领域的代表性项目。"
+      }
     },
     "research": {
       "label": "Research",
@@ -41,30 +63,56 @@
           "text": "Robotic interaction with complex physical environments.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "智能操作",
+            "text": "机器人与复杂物理环境的交互。",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Multi-robot systems",
           "text": "Coordinated robotic tasks and system integration.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "多机器人系统",
+            "text": "多机器人任务协调与系统集成。",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Circular manufacturing",
           "text": "Robotic disassembly for component recovery, reuse and remanufacturing.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "循环制造",
+            "text": "面向零部件回收、再利用和再制造的机器人拆解。",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Digital manufacturing",
           "text": "Digital models, simulation and intelligent automation.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "数字化制造",
+            "text": "数字模型、仿真及智能自动化。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "科研",
+        "title": "科研方向",
+        "subtitle": "工业机器人与智能制造",
+        "intro": "我的研究聚焦于复杂工业任务中的智能机器人操作与自动化，尤其关注机器人拆解与循环制造。"
+      }
     },
     "publications": {
       "label": "Publications & Patents",
@@ -77,23 +125,44 @@
           "text": "Automation, 2026, 7(6), 200.",
           "link": "https://www.mdpi.com/2673-4052/7/6/200",
           "linkLabel": "Read paper",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "面向零部件回收与再制造的永磁电机机器人拆解",
+            "text": "Automation, 2026, 7(6), 200。",
+            "linkLabel": "阅读论文"
+          }
         },
         {
           "title": "Demonstration video",
           "text": "Robotic disassembly demonstration.",
           "link": "https://youtu.be/d4lD0FRIbjE",
           "linkLabel": "Watch demonstration",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "演示视频",
+            "text": "机器人拆解技术演示。",
+            "linkLabel": "观看演示"
+          }
         },
         {
           "title": "Patents",
           "text": "A verified list of public patent records will be added separately.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "专利",
+            "text": "经核实的公开专利清单将另行补充。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "论文与专利",
+        "title": "论文与专利",
+        "subtitle": "代表性科研成果",
+        "intro": ""
+      }
     },
     "commercialisation": {
       "label": "Commercialisation",
@@ -106,23 +175,44 @@
           "text": "Understanding operational challenges and evaluating opportunities for automation.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "产业合作",
+            "text": "了解工业运营挑战，评估自动化应用机会。",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Prototype development",
           "text": "Translating research concepts into demonstrable robotic systems.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "原型开发",
+            "text": "将科研概念转化为可演示的机器人系统。",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Technology transfer",
           "text": "Exploring pathways towards industrial validation and deployment.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "技术转移",
+            "text": "探索工业验证与部署路径。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "技术商业化",
+        "title": "技术商业化",
+        "subtitle": "从科研原型到工业应用",
+        "intro": "通过市场调研、原型开发与技术转移，将学术机器人研究与实际工业需求相结合。"
+      }
     },
     "education": {
       "label": "Education & Teaching",
@@ -135,23 +225,44 @@
           "text": "University of Birmingham",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "机械工程博士",
+            "text": "英国伯明翰大学",
+            "linkLabel": ""
+          }
         },
         {
           "title": "MEng in Mechanical Engineering",
           "text": "University of Birmingham · 2019",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "机械工程硕士（MEng）",
+            "text": "英国伯明翰大学 · 2019",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Teaching and supervision",
           "text": "Mechanical engineering teaching, robotics research and student project supervision.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "教学与指导",
+            "text": "机械工程教学、机器人研究及学生项目指导。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "教育与教学",
+        "title": "教育与教学",
+        "subtitle": "机械工程与机器人技术",
+        "intro": ""
+      }
     },
     "contact": {
       "label": "CV & Contact",
@@ -164,16 +275,32 @@
           "text": "Research Fellow\nUniversity of Birmingham, United Kingdom",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "工作单位",
+            "text": "研究员\n英国伯明翰大学",
+            "linkLabel": ""
+          }
         },
         {
           "title": "Curriculum vitae",
           "text": "A public CV and verified professional contact links will be added separately.",
           "link": "",
           "linkLabel": "",
-          "image": ""
+          "image": "",
+          "zh": {
+            "title": "个人简历",
+            "text": "公开版简历及经核实的职业联系方式将另行补充。",
+            "linkLabel": ""
+          }
         }
-      ]
+      ],
+      "zh": {
+        "label": "简历与联系",
+        "title": "简历与联系",
+        "subtitle": "研究员 · 英国伯明翰大学",
+        "intro": ""
+      }
     }
   },
   "projects": [
@@ -183,7 +310,13 @@
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Robotics"
+      "category": "Robotics",
+      "zh": {
+        "title": "电动汽车电池拆解",
+        "text": "研究电动汽车电池的安全机器人接入与拆解。",
+        "linkLabel": "",
+        "category": "机器人技术"
+      }
     },
     {
       "title": "Permanent-magnet motor disassembly",
@@ -191,7 +324,13 @@
       "link": "https://youtu.be/d4lD0FRIbjE",
       "linkLabel": "Watch demonstration",
       "image": "",
-      "category": "Robotics"
+      "category": "Robotics",
+      "zh": {
+        "title": "永磁电机拆解",
+        "text": "面向零部件回收与再制造的双机器人系统。",
+        "linkLabel": "观看演示",
+        "category": "机器人技术"
+      }
     },
     {
       "title": "Industrial welding automation",
@@ -199,7 +338,13 @@
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Automation"
+      "category": "Automation",
+      "zh": {
+        "title": "工业焊接自动化",
+        "text": "自动化制造设备与工艺集成。",
+        "linkLabel": "",
+        "category": "自动化"
+      }
     },
     {
       "title": "Construction robotics",
@@ -207,7 +352,13 @@
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Mechanical design"
+      "category": "Mechanical design",
+      "zh": {
+        "title": "建筑机器人",
+        "text": "面向建筑应用的机械系统与机器人解决方案。",
+        "linkLabel": "",
+        "category": "机械设计"
+      }
     }
   ]
 }
