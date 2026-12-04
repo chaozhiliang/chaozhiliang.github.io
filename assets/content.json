@@ -81,56 +81,7 @@
       "title": "Research",
       "subtitle": "Industrial robotics and intelligent manufacturing",
       "intro": "My research focuses on intelligent robotic manipulation and automation for complex industrial tasks, with particular emphasis on disassembly and circular manufacturing.",
-      "sections": [
-        {
-          "title": "Intelligent manipulation",
-          "text": "Robotic interaction with complex physical environments.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "智能操作",
-            "text": "机器人与复杂物理环境的交互。",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "Multi-robot systems",
-          "text": "Coordinated robotic tasks and system integration.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "多机器人系统",
-            "text": "多机器人任务协调与系统集成。",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "Circular manufacturing",
-          "text": "Robotic disassembly for component recovery, reuse and remanufacturing.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "循环制造",
-            "text": "面向零部件回收、再利用和再制造的机器人拆解。",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "Digital manufacturing",
-          "text": "Digital models, simulation and intelligent automation.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "数字化制造",
-            "text": "数字模型、仿真及智能自动化。",
-            "linkLabel": ""
-          }
-        }
-      ],
+      "sections": [],
       "zh": {
         "label": "科研",
         "title": "科研方向",
