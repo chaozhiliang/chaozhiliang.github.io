@@ -5,32 +5,7 @@
       "title": "Robotics for intelligent and circular manufacturing",
       "subtitle": "Chaozhi Liang, PhD | Robotics researcher & engineer",
       "intro": "I am a robotics researcher and engineer at the University of Birmingham, developing intelligent robotic systems that bridge research, industrial engineering and commercialisation.",
-      "sections": [
-        {
-          "title": "Research interests",
-          "text": "Intelligent manipulation · Multi-robot systems · Robotic disassembly · Circular manufacturing",
-          "link": "research.html",
-          "linkLabel": "Explore research",
-          "image": "",
-          "zh": {
-            "title": "研究方向",
-            "text": "智能操作 · 多机器人系统 · 机器人拆解 · 循环制造",
-            "linkLabel": "探索科研"
-          }
-        },
-        {
-          "title": "Engineering experience",
-          "text": "Mechanical design, modelling, robotic integration and validation of TRL 5–6 disassembly systems.",
-          "link": "engineering.html",
-          "linkLabel": "View portfolio",
-          "image": "",
-          "zh": {
-            "title": "工程经验",
-            "text": "机械设计、建模、机器人集成及 TRL 5–6 拆解系统验证。",
-            "linkLabel": "查看作品集"
-          }
-        }
-      ],
+      "sections": [],
       "zh": {
         "label": "首页",
         "title": "面向智能制造与循环制造的机器人技术",
