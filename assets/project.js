@@ -29,6 +29,13 @@ tabs.forEach((tab, i) => {
   };
 });
 
+document.querySelectorAll('[data-requires-assets]').forEach(section => {
+  const paths = section.dataset.requiresAssets.trim().split(/\s+/);
+  Promise.all(paths.map(path => fetch(path, { method: 'HEAD', cache: 'no-store' })
+    .then(response => response.ok).catch(() => false)))
+    .then(available => { section.hidden = !available.every(Boolean); });
+});
+
 const projectId = document.body.dataset.project;
 if (projectId) {
   const renderProject = data => {

@@ -7,8 +7,8 @@
   <title>Permanent-magnet motor disassembly | Chaozhi Liang</title>
   <link rel="stylesheet" href="assets/site.css?v=20261212">
   <script defer src="assets/site.js?v=20261212"></script>
-  <script defer src="assets/content-local.js?v=20261212"></script>
-  <script defer src="assets/project.js?v=20261212"></script>
+  <script defer src="assets/content-local.js?v=20261212-motor"></script>
+  <script defer src="assets/project.js?v=20261212-motor"></script>
 </head>
 <body class="project-case" data-project="pm-motor">
   <aside>
@@ -28,6 +28,33 @@
       <h1 data-en="Permanent-magnet motor disassembly" data-zh="永磁电机拆解">Permanent-magnet motor disassembly</h1>
       <p data-en="Robotic disassembly of permanent-magnet motors for component recovery. Magnetic-force modelling and prediction support rotor extraction, while robotic milling removes copper coils and dedicated tooling handles press-fit parts." data-zh="通过机器人拆解永磁电机以回收零部件。磁力建模与预测支持转子抽取；机器人铣削用于拆除铜线圈，专用工具用于拆卸过盈配合零件。">Robotic disassembly of permanent-magnet motors for component recovery. Magnetic-force modelling and prediction support rotor extraction, while robotic milling removes copper coils and dedicated tooling handles press-fit parts.</p>
     </div>
+    <section class="case-showcase" data-requires-assets="assets/motor-disassembly-cad.png assets/motor-disassembly-cell.jpg assets/motor-disassembly-operation.mp4" aria-label="Project visuals" hidden>
+      <div class="case-tabs" role="tablist" aria-label="Choose project visual">
+        <button id="model-tab" type="button" role="tab" aria-controls="model-panel" aria-selected="true" tabindex="0" data-en="3D model" data-zh="三维模型">3D model</button>
+        <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="false" tabindex="-1" data-en="Robotic cell overview" data-zh="工作站全景">Robotic cell overview</button>
+        <button id="operation-tab" type="button" role="tab" aria-controls="operation-panel" aria-selected="false" tabindex="-1" data-en="In operation" data-zh="运行视频">In operation</button>
+      </div>
+      <div id="model-panel" class="case-panel" role="tabpanel" aria-labelledby="model-tab">
+        <div class="case-stage">
+          <img src="assets/motor-disassembly-cad.png" alt="Three-dimensional model of the motor-disassembly robotic cell" width="1280" height="720" decoding="async">
+        </div>
+        <p class="case-caption" data-en="3D model of the motor-disassembly cell." data-zh="电机拆解工作站三维模型。">3D model of the motor-disassembly cell.</p>
+      </div>
+      <div id="overview-panel" class="case-panel" role="tabpanel" aria-labelledby="overview-tab" hidden>
+        <div class="case-stage">
+          <img src="assets/motor-disassembly-cell.jpg" alt="Motor-disassembly robotic cell in the laboratory" width="1280" height="720" decoding="async">
+        </div>
+        <p class="case-caption" data-en="Motor-disassembly robotic cell in the laboratory." data-zh="实验室中的电机拆解机器人工作站。">Motor-disassembly robotic cell in the laboratory.</p>
+      </div>
+      <div id="operation-panel" class="case-panel" role="tabpanel" aria-labelledby="operation-tab" hidden>
+        <div class="case-stage case-stage--video">
+          <video controls playsinline preload="metadata" poster="assets/motor-disassembly-cell.jpg" width="1280" height="720" aria-label="Motor-disassembly cell in operation">
+            <source src="assets/motor-disassembly-operation.mp4" type="video/mp4">
+          </video>
+        </div>
+        <p class="case-caption" data-en="See the motor-disassembly cell in operation." data-zh="展示电机拆解机器人工作站的实际运行过程。">See the motor-disassembly cell in operation.</p>
+      </div>
+    </section>
     <div class="case-results" aria-label="Project results">
       <div><strong>32.72%</strong><span data-en="shorter process time" data-zh="工艺时间缩短">shorter process time</span></div>
     </div>

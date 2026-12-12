@@ -373,16 +373,6 @@
         "category": "机器人技术"
       },
       "id": "pm-motor",
-      "media": [
-        {
-          "kind": "video",
-          "title": "Watch demonstration",
-          "url": "https://youtu.be/d4lD0FRIbjE",
-          "zh": {
-            "title": "观看演示"
-          }
-        }
-      ],
       "area": "research"
     },
     {
