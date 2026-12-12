@@ -54,3 +54,39 @@ body:has(.home-video-hero) main>h1{display:none}
 @media(max-width:760px){aside .language-switch{position:static;margin-top:18px}}
 
 .publications-page article h3 a{color:inherit;text-decoration:none}.publications-page article h3 a:hover{text-decoration:underline}
+
+/* Compact project case study */
+.case-page{max-width:1280px;padding-top:64px}
+.case-intro h1{margin:0 0 12px;font-size:clamp(34px,4vw,52px)}
+.case-intro p{max-width:760px;margin:0;font-size:18px;line-height:1.6}
+.case-showcase{margin-top:26px}
+.case-tabs{display:flex;gap:8px;border-bottom:1px solid var(--line)}
+.case-tabs button{font:inherit;font-size:16px;font-weight:600;color:var(--accent);background:transparent;border:0;border-bottom:3px solid transparent;padding:9px 15px;cursor:pointer}
+.case-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.case-panel[hidden]{display:none}
+.case-stage{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;max-height:450px;min-height:250px;padding:24px;border:2px dashed #acbdc6;background:linear-gradient(135deg,#edf2f4,#e4ebee);color:var(--ink);text-align:center}
+.case-stage.case-stage--photo{display:block;aspect-ratio:16/9;min-height:0;max-height:none;overflow:hidden;padding:0;border:0;background:#dce3e5}
+.case-stage.case-stage--video{display:block;aspect-ratio:auto;min-height:0;max-height:none;overflow:hidden;padding:0;border:0;border-radius:10px;background:#172832}
+.case-stage span{font-size:18px;font-weight:600}
+.case-stage img,.case-stage video{display:block;width:100%;height:100%;object-fit:cover}
+.case-stage--photo img{object-position:center}
+.case-stage--video video{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#172832}
+.case-caption{margin:8px 0 0;color:var(--accent);font-size:14px}
+.case-results{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
+.case-results>div{display:flex;flex-direction:column;padding:14px 18px;border-top:2px solid var(--sage);background:#f4f6f7}
+.case-results strong{font-size:25px;line-height:1.2;color:var(--ink)}
+.case-results span{font-size:14px}
+@media(max-width:760px){
+  .case-page{padding-top:28px}
+  .case-stage{min-height:220px}
+}
+@media(max-width:480px){
+  .case-intro p{font-size:16px}
+  .case-tabs button{font-size:14px;padding:9px 10px}
+  .case-stage{min-height:190px}
+  .case-stage span{font-size:16px}
+  .case-results{gap:6px}
+  .case-results>div{padding:10px}
+  .case-results strong{font-size:20px}
+  .case-results span{font-size:12px}
+}

@@ -8,3 +8,31 @@ document.querySelectorAll('a[href*="patents.google.com/?q=("]').forEach(a=>{cons
 setTimeout(()=>{const zh=new URLSearchParams(location.search).get('lang')==='zh';const labels=zh?{Home:'首页','Engineering Portfolio':'工程作品集',Research:'科研','Publications & Patents':'出版物与专利',Commercialisation:'技术商业化','Education & Teaching':'教育与教学'}:{'首页':'Home','工程作品集':'Engineering Portfolio','科研':'Research','出版物与专利':'Publications & Patents','技术商业化':'Commercialisation','教育与教学':'Education & Teaching'};document.querySelectorAll('nav a').forEach(a=>{const key=a.textContent.trim();if(labels[key])a.textContent=labels[key]});const switches=[...document.querySelectorAll('.language-switch')];const aside=document.querySelector('aside');if(aside&&switches.length){switches.slice(1).forEach(x=>x.remove());aside.append(switches[0]);}document.querySelectorAll('.language-switch button').forEach((b,i)=>{b.setAttribute('aria-pressed',String((i===1)===zh));b.onclick=()=>{const u=new URL(location.href);u.searchParams.set('lang',i?'zh':'en');location.href=u.href;};});},80);
 if((location.pathname.endsWith('/index.html')||location.pathname.endsWith('/'))&&!document.querySelector('.home-hero-video')){const v=document.createElement('video');v.className='home-hero-video';v.autoplay=true;v.muted=true;v.playsInline=true;v.loop=true;v.src='assets/home-background-20s-web.mp4';document.querySelector('main').prepend(v);}
 if(document.querySelector('.home-hero-video')&&!document.querySelector('.home-video-hero')){const v=document.querySelector('.home-hero-video');const hero=document.createElement('div');hero.className='home-video-hero';v.parentNode.insertBefore(hero,v);hero.append(v);const overlay=document.createElement('div');overlay.className='home-video-overlay';overlay.innerHTML='<span class="eyebrow">Robotics · Intelligent manufacturing · Circular systems</span><h1>Robotics for intelligent and circular manufacturing</h1>';hero.append(overlay);}
+if(document.body.classList.contains('welding-case')){
+  const isChinese=new URLSearchParams(location.search).get('lang')==='zh';
+  document.documentElement.lang=isChinese?'zh-CN':'en';
+  document.querySelectorAll('[data-en][data-zh]').forEach(el=>{
+    el.textContent=el.dataset[isChinese?'zh':'en'];
+  });
+  document.title=(isChinese?'工业焊接自动化':'Industrial welding automation')+' | Chaozhi Liang';
+  const tabs=[...document.querySelectorAll('.case-tabs [role="tab"]')];
+  const showTab=index=>{
+    if(index!==1)document.querySelector('#operation-panel video')?.pause();
+    tabs.forEach((tab,i)=>{
+      const active=i===index;
+      tab.setAttribute('aria-selected',String(active));
+      tab.tabIndex=active?0:-1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden=!active;
+    });
+  };
+  tabs.forEach((tab,i)=>{
+    tab.addEventListener('click',()=>showTab(i));
+    tab.addEventListener('keydown',event=>{
+      const next=event.key==='ArrowRight'?(i+1)%tabs.length:event.key==='ArrowLeft'?(i+tabs.length-1)%tabs.length:event.key==='Home'?0:event.key==='End'?tabs.length-1:null;
+      if(next===null)return;
+      event.preventDefault();
+      showTab(next);
+      tabs[next].focus();
+    });
+  });
+}
