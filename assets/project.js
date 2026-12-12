@@ -30,6 +30,10 @@ tabs.forEach((tab, i) => {
 });
 
 document.querySelectorAll('[data-requires-assets]').forEach(section => {
+  if (location.protocol === 'file:') {
+    section.hidden = false;
+    return;
+  }
   const paths = section.dataset.requiresAssets.trim().split(/\s+/);
   Promise.all(paths.map(path => fetch(path, { method: 'HEAD', cache: 'no-store' })
     .then(response => response.ok).catch(() => false)))
