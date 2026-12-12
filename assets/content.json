@@ -344,14 +344,14 @@
   "projects": [
     {
       "title": "EV battery disassembly",
-      "text": "Modular tools, adjustable fixtures, pneumatic circuits and parameterised robot routines. TRL 5–6 demonstrators; battery module process time reduced by 41.86%.",
+      "text": "Designed and built from scratch, this robotic cell automates key steps in electric vehicle battery module disassembly. It combines custom fixtures and tools, robot programs, pneumatic and electrical systems, and a Beckhoff-based safety system. Prototype tests compared its processing time and projected operating costs with manual disassembly.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "电动汽车电池拆解",
-        "text": "模块化工具、可调夹具、气动回路及参数化机器人程序。TRL 5–6 原型；电池模组工艺时间减少 41.86%。",
+        "text": "这套机器人工作站从零开始设计和制造，可自动完成电动汽车电池模组拆解中的关键步骤。系统集成了定制夹具和工具、机器人程序、气动与电气系统，以及基于 Beckhoff 的安全系统。原型测试将其处理时间和预计运行成本与人工拆解进行了比较。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -361,14 +361,14 @@
     },
     {
       "title": "Permanent-magnet motor disassembly",
-      "text": "Analytical and finite-element magnetic force models, neural-network force prediction, robotic copper-coil milling and press-fit component removal.",
+      "text": "Robotic disassembly of permanent-magnet motors for component recovery. Magnetic-force modelling and prediction support rotor extraction, while robotic milling removes copper coils and dedicated tooling handles press-fit parts.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
-        "text": "解析及有限元磁力模型、神经网络力预测、机器人铜线圈铣削与过盈配合零件拆卸。",
+        "text": "通过机器人拆解永磁电机以回收零部件。磁力建模与预测支持转子抽取；机器人铣削用于拆除铜线圈，专用工具用于拆卸过盈配合零件。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -386,15 +386,15 @@
       "area": "research"
     },
     {
-      "title": "Industrial welding automation",
-      "text": "Independently designed a patented 15-metre silicon steel welding line using GD&T. CV reports approximately 99% welding success, four years of fault-free operation and two tonnes/day output.",
+      "title": "Automated Welding and Recoiling Line for Recovered Silicon Steel",
+      "text": "A 15-metre automated line turns reclaimed silicon-steel sheets into reusable coils. It achieves approximately 99% welding success and two tonnes per day, with no major breakdowns in four years of operation.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Automation",
       "zh": {
-        "title": "工业焊接自动化",
-        "text": "独立设计15米专利硅钢焊接生产线，采用 GD&T。简历记录焊接成功率约99%、四年无故障运行及日产两吨。",
+        "title": "回收硅钢片自动焊接与收卷生产线",
+        "text": "这条 15 米自动产线将回收硅钢片加工成可再利用的卷材。焊接成功率约 99%，日产量约两吨，运行四年无重大故障。",
         "linkLabel": "",
         "category": "自动化"
       },
@@ -404,14 +404,14 @@
     },
     {
       "title": "Construction robotics",
-      "text": "Mechanical development, FEA/CFD and prototype validation. Contributed to adhesive robots (TRL 8), transport robots (TRL 9) and a hydraulic arm (TRL 6).",
+      "text": "Mechanical design and prototype validation for three construction-robotics platforms: an adhesive robot, a transport robot and a hydraulic arm. Structural and fluid simulations supported their development.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Mechanical design",
       "zh": {
         "title": "建筑机器人",
-        "text": "机械开发、有限元／流体仿真与原型验证。参与涂胶机器人（TRL 8）、运输机器人（TRL 9）及液压机械臂（TRL 6）开发。",
+        "text": "面向建筑应用的三类机器人平台：涂胶机器人、运输机器人和液压机械臂。机械设计、结构与流体仿真以及原型验证支持了设备开发。",
         "linkLabel": "",
         "category": "机械设计"
       },

@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Industrial welding automation project by Chaozhi Liang">
-  <title>Industrial welding automation | Chaozhi Liang</title>
+  <meta name="description" content="Automated welding and recoiling line for recovered silicon steel">
+  <title>Automated Welding and Recoiling Line for Recovered Silicon Steel | Chaozhi Liang</title>
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/site.js"></script>
+  <script defer src="assets/project.js"></script>
 </head>
-<body class="welding-case">
+<body class="project-case">
   <aside>
     <a class="brand" href="index.html">Chaozhi Liang</a>
     <nav aria-label="Main navigation">
@@ -23,16 +24,24 @@
 
   <main class="case-page">
     <div class="case-intro">
-      <h1 data-en="Industrial welding automation" data-zh="工业焊接自动化">Industrial welding automation</h1>
-      <p data-en="I designed a 15-metre automated welding line for silicon steel, applying GD&amp;T throughout the mechanical design." data-zh="我设计了一条用于硅钢的 15 米自动焊接产线，并在机械设计中应用 GD&amp;T。">I designed a 15-metre automated welding line for silicon steel, applying GD&amp;T throughout the mechanical design.</p>
+      <h1 data-en="Automated Welding and Recoiling Line for Recovered Silicon Steel" data-zh="回收硅钢片自动焊接与收卷生产线">Automated Welding and Recoiling Line for Recovered Silicon Steel</h1>
+      <p class="case-period" data-en="Product launched · Apr 2021–present" data-zh="产品已上市 · 2021 年 4 月至今">Product launched · Apr 2021–present</p>
+      <p data-en="Transform silicon-steel sheets recovered from end-of-life transformers into reusable coils with an integrated automated production line. Designed for sheets 0.23–0.38 mm thick, 100–400 mm wide and 500–2,000 mm long, it combines feeding, precision cutting, laser welding, vision-based inspection, transfer and recoiling to reduce manual welding and support safer, more efficient material reuse." data-zh="这条一体化自动产线将退役变压器回收的硅钢片焊接并收卷为可再利用的卷材。设备适用于厚 0.23–0.38 毫米、宽 100–400 毫米、长 500–2,000 毫米的硅钢片，集成上料、精密剪切、激光焊接、视觉检测、输送和收卷，减少人工焊接，并支持更安全、更高效的材料再利用。">Transform silicon-steel sheets recovered from end-of-life transformers into reusable coils with an integrated automated production line. Designed for sheets 0.23–0.38 mm thick, 100–400 mm wide and 500–2,000 mm long, it combines feeding, precision cutting, laser welding, vision-based inspection, transfer and recoiling to reduce manual welding and support safer, more efficient material reuse.</p>
     </div>
 
     <section class="case-showcase" aria-label="Project visuals">
       <div class="case-tabs" role="tablist" aria-label="Choose project visual">
-        <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="true" tabindex="0" data-en="Production line overview" data-zh="产线全景">Production line overview</button>
+        <button id="model-tab" type="button" role="tab" aria-controls="model-panel" aria-selected="true" tabindex="0" data-en="3D model" data-zh="三维模型">3D model</button>
+        <button id="overview-tab" type="button" role="tab" aria-controls="overview-panel" aria-selected="false" tabindex="-1" data-en="Production line overview" data-zh="产线全景">Production line overview</button>
         <button id="operation-tab" type="button" role="tab" aria-controls="operation-panel" aria-selected="false" tabindex="-1" data-en="In operation" data-zh="运行视频">In operation</button>
       </div>
-      <div id="overview-panel" class="case-panel" role="tabpanel" aria-labelledby="overview-tab">
+      <div id="model-panel" class="case-panel" role="tabpanel" aria-labelledby="model-tab">
+        <div class="case-stage case-stage--model">
+          <img src="assets/welding-line-cad-wide.png" alt="Three-dimensional CAD view of the automated silicon-steel welding line" width="994" height="461" decoding="async">
+        </div>
+        <p class="case-caption" data-en="3D CAD model of the welding production line." data-zh="焊接生产线三维 CAD 模型。">3D CAD model of the welding production line.</p>
+      </div>
+      <div id="overview-panel" class="case-panel" role="tabpanel" aria-labelledby="overview-tab" hidden>
         <div class="case-stage case-stage--photo">
           <img src="assets/welding-line-overview-edited.jpg" alt="Overview photograph of the automated welding line, showing the control panel, welding equipment and conveyor" width="2200" height="1238" decoding="async">
         </div>
@@ -51,8 +60,9 @@
     <div class="case-results" aria-label="Project results">
       <div><strong>≈99%</strong><span data-en="welding success" data-zh="焊接成功率">welding success</span></div>
       <div><strong>2 t</strong><span data-en="daily output" data-zh="日产量">daily output</span></div>
-      <div><strong>4 years</strong><span data-en="fault-free operation" data-zh="无故障运行">fault-free operation</span></div>
+      <div><strong data-en="4 years" data-zh="4 年">4 years</strong><span data-en="no major breakdowns" data-zh="无重大故障">no major breakdowns</span></div>
     </div>
+    <p class="case-reference"><span data-en="Patent" data-zh="专利">Patent</span> · <span data-en="Automatic welding production line for silicon steel sheets" data-zh="硅钢片自动化焊接生产线">Automatic welding production line for silicon steel sheets</span> (<a href="https://patents.google.com/patent/CN115255959A/zh" target="_blank" rel="noopener noreferrer">CN115255959A ↗</a>)</p>
   </main>
 </body>
 </html>

@@ -1,0 +1,10 @@
+.codex-attachments/
+_archive/
+tmp/
+assets/home-background-20s.mp4
+assets/home-battery.mp4
+assets/home-motor.mp4
+assets/welding-line-cad.png
+assets/welding-line-overview.jpg
+assets/*preview*.jpg
+site-release-*.zip
