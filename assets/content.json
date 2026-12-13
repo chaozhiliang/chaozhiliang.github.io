@@ -361,14 +361,14 @@
     },
     {
       "title": "Permanent-magnet motor disassembly",
-      "text": "An integrated robotic cell for recovering valuable components from end-of-life permanent-magnet motors. Dual robots, dedicated fixtures and magnetic-force-aware extraction support safer removal of rotors, bearings and copper coils, while modular tooling enables adaptation to different motor designs.",
+      "text": "Designed and built from scratch, this integrated robotic cell recovers valuable components from end-of-life permanent-magnet motors. The system combines dual robots, custom fixtures, dedicated tooling and magnetic-force-aware extraction for safer removal of rotors, bearings and copper coils. Its modular architecture supports adaptation to different motor designs.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
-        "text": "这套一体化机器人工作站用于回收退役永磁电机中的高价值零部件。双机器人、专用夹具和磁力辅助抽取支持更安全地拆卸转子、轴承和铜线圈；模块化工具便于适配不同电机设计。",
+        "text": "这套一体化机器人工作站从零开始设计和制造，用于回收退役永磁电机中的高价值零部件。系统集成双机器人、定制夹具、专用工具和磁力辅助抽取，更安全地拆卸转子、轴承和铜线圈；模块化架构支持适配不同电机设计。",
         "linkLabel": "",
         "category": "机器人技术"
       },
