@@ -27,6 +27,7 @@
 ├─ admin/                        可选的在线内容编辑器
 ├─ tests/                        简单检查脚本
 ├─ MEDIA.md                      已使用媒体的线上地址
+├─ prepare-project-media.ps1     按视频比例处理项目图片和视频
 └─ sync-content.ps1              更新本地预览副本
 ```
 
@@ -92,6 +93,22 @@ assets/site.css    → 四个项目共用的排版样式
 ## 修改图片和视频
 
 网页使用 `assets/文件名`，例如 `src="assets/motor-disassembly-cell.jpg"`。你把素材上传到 GitHub 的 `assets` 后，先同步本地仓库，再改页面；这样本地预览和线上网页会使用同名文件。已接入的 motor 项目只需保持现有三个文件名。
+
+### 重复使用的素材处理命令
+
+`prepare-project-media.ps1` 接收一段视频、一张 3D/CAD 图片和一张实景图片。它以视频的横竖比例确定输出画面；图片完整放入画面，空余位置使用原图的模糊背景，不拉伸设备。视频压缩到适合 GitHub 网页上传的大小，保持原播放时长。默认输出到桌面 `1` 文件夹。
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\prepare-project-media.ps1 `
+  -ProjectSlug battery-disassembly `
+  -VideoFile "D:\input\operation.mp4" `
+  -ModelImage "D:\input\cad.png" `
+  -OverviewImage "D:\input\overview.jpg"
+```
+
+上例会产生 `battery-disassembly-cad.png`、`battery-disassembly-overview.jpg`、`battery-disassembly-operation.mp4`。脚本需要 FFmpeg 和 FFprobe；如果没有自动找到，可用 `-FfmpegDirectory "C:\path\to\ffmpeg\bin"` 指定。默认不会覆盖同名成品；明确要替换时才加 `-Overwrite`。
+
+云端文件夹的共享链接需要先下载或通过连接的云盘读取到本地，脚本再处理这些文件。脚本只负责处理和命名，不会上传文件或修改网页。上传前还需要在对应的 `project-*.html` 中预接这三个文件名；我可以在每次处理素材时一起完成，因此你上传后页面就会自动显示。
 
 ## 发布顺序
 

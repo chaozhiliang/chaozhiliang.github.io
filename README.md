@@ -6,6 +6,7 @@ Project card text and project detail titles/descriptions come from `assets/conte
 `MEDIA.md` lists the public URLs of every image and video currently used by the website. Git pushes transfer changed files; unchanged media is retained on GitHub Pages without being uploaded again.
 
 For manual edits, start with [`EDITING_GUIDE.md`](EDITING_GUIDE.md).
+Use `prepare-project-media.ps1` to make matched project images and a duration-preserving web video before uploading them to `assets/`.
 
 ## Content management
 Open `/admin/` on the published website. The self-hosted CMS edits `assets/content.json` and uploads files to `assets/media/`. Connect before editing with a fine-grained GitHub personal access token restricted to this repository (Contents: Read and write). The token stays in browser memory and is never committed or saved to browser storage. Revoke it when no longer needed. The CMS does not require an OAuth server or a paid service. GitHub Pages must be enabled for main / root. This is not Decap CMS. Browser end-to-end testing and Pages availability still need verification.
