@@ -4,13 +4,13 @@ window.__SITE_CONTENT__ = {
       "label": "Home ",
       "title": "Robotics for intelligent and circular manufacturing",
       "subtitle": "Chaozhi Liang, PhD | Robotics researcher & engineer",
-      "intro": "I am a robotics researcher and engineer at the University of Birmingham, developing intelligent robotic systems that bridge research, industrial engineering and commercialisation.",
+      "intro": "",
       "sections": [],
       "zh": {
         "label": "首页",
         "title": "面向智能制造与循环制造的机器人技术",
         "subtitle": "梁朝智 博士 | 机器人研究与工程",
-        "intro": "我在英国伯明翰大学从事机器人研究与工程开发，致力于构建连接学术研究、工业工程与技术商业化的智能机器人系统。"
+        "intro": ""
       }
     },
     "engineering": {
