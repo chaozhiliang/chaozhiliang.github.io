@@ -80,7 +80,8 @@
   const title = lang === 'zh' ? '面向智能制造与循环制造的机器人技术' : 'Robotics for intelligent and circular manufacturing';
   const main = document.querySelector('main');
   main.querySelector('h1').textContent = title;
-  main.querySelector('.intro')?.remove();
+  const intro = main.querySelector('.intro');
+  if (intro) { intro.textContent = ''; intro.hidden = true; }
   const video = document.createElement('video');
   video.className = 'home-hero-video';
   video.autoplay = video.muted = video.playsInline = video.loop = true;
