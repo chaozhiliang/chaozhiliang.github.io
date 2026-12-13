@@ -360,17 +360,17 @@
       "area": "research"
     },
     {
-      "title": "Permanent-magnet motor disassembly",
-      "text": "Designed and built from scratch, this integrated robotic cell recovers valuable components from end-of-life permanent-magnet motors. The system combines dual robots, custom fixtures, dedicated tooling and magnetic-force-aware extraction for safer removal of rotors, bearings and copper coils. Its modular architecture supports adaptation to different motor designs.",
+      "title": "Magnetic force modelling",
+      "text": "A physics-based magnetic-force model for safer robotic rotor extraction from permanent-magnet motors. It predicts how magnetic forces change as the rotor leaves the stator, then guides a centred removal path that reduces peak force and helps protect reusable components.",
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Robotics",
+      "category": "Fundamental research",
       "zh": {
-        "title": "永磁电机拆解",
-        "text": "这套一体化机器人工作站从零开始设计和制造，用于回收退役永磁电机中的高价值零部件。系统集成双机器人、定制夹具、专用工具和磁力辅助抽取，更安全地拆卸转子、轴承和铜线圈；模块化架构支持适配不同电机设计。",
+        "title": "磁力建模",
+        "text": "面向永磁电机安全转子抽取的物理磁力模型。模型预测转子离开定子时的磁力变化，并引导居中抽取路径，降低峰值拆解力，保护可再利用零部件。",
         "linkLabel": "",
-        "category": "机器人技术"
+        "category": "基础研究"
       },
       "id": "pm-motor",
       "area": "research"
