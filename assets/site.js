@@ -80,9 +80,7 @@
   const title = lang === 'zh' ? '面向智能制造与循环制造的机器人技术' : 'Robotics for intelligent and circular manufacturing';
   const main = document.querySelector('main');
   main.querySelector('h1').textContent = title;
-  main.querySelector('.intro').textContent = lang === 'zh'
-    ? '我在英国伯明翰大学从事机器人研究与工程开发，致力于构建连接学术研究、工业工程与技术商业化的智能机器人系统。'
-    : 'I am a robotics researcher and engineer at the University of Birmingham, developing intelligent robotic systems that bridge research, industrial engineering and commercialisation.';
+  main.querySelector('.intro')?.remove();
   const video = document.createElement('video');
   video.className = 'home-hero-video';
   video.autoplay = video.muted = video.playsInline = video.loop = true;
