@@ -13,5 +13,8 @@ These files are hosted with the website on GitHub Pages. Page code uses relative
 | EV battery | Robotic cell photo | https://chaozhiliang.github.io/assets/ev-battery-cell.jpg |
 | EV battery | Video poster | https://chaozhiliang.github.io/assets/ev-battery-operation-poster.jpg |
 | EV battery | Operation video | https://chaozhiliang.github.io/assets/ev-battery-operation-web.mp4 |
+| Motor disassembly | 3D model image | https://chaozhiliang.github.io/assets/motor-disassembly-cad.png |
+| Motor disassembly | Robotic cell photo | https://chaozhiliang.github.io/assets/motor-disassembly-cell.jpg |
+| Motor disassembly | Operation video | https://chaozhiliang.github.io/assets/motor-disassembly-operation.mp4 |
 
 Only media used by the public website is listed here. Original footage and editing previews remain local.
