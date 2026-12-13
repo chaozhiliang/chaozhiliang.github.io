@@ -59,11 +59,14 @@
 | Automated welding and recoiling line | `welding` | [project-welding.html](project-welding.html) | Engineering Portfolio | 3D 图、产线照片、视频 |
 | Construction robotics | `construction` | [project-construction.html](project-construction.html) | Engineering Portfolio | 目前没有展示素材 |
 
+新项目使用统一模板 `project-template.html?project=项目ID`。以后只需在 `assets/content.json` 的 `projects` 数组新增记录：填写 `id`、`title`、`text`、`category`、`area`，可选 `period` 和 `link`；图片或视频放进 `media` 数组（填写 `kind`、`url`、`title`）。列表卡片和详情页会自动生成，详情页统一使用单框标签切换布局。
+
 项目页面的内容分两处：
 
 ```text
-assets/content.json → 项目标题、介绍，以及列表卡片文字
-project-*.html     → 项目状态与时间、图片／视频、结果数字、论文／专利链接
+assets/content.json → 项目标题、介绍、状态、媒体，以及列表卡片文字
+project-*.html      → 现有旧项目的专用布局
+project-template.html → 新项目统一的单框标签模板
 assets/site.css    → 四个项目共用的排版样式
 ```
 
