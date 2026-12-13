@@ -12,7 +12,10 @@
 ├─ publications.html            论文与专利
 ├─ commercialisation.html       技术商业化
 ├─ education.html               教育与教学
-├─ project-*.html               四个项目详情页
+├─ project-ev-battery.html       电动汽车电池模组拆解
+├─ project-pm-motor.html         永磁电机拆解
+├─ project-welding.html          硅钢片焊接与收卷产线
+├─ project-construction.html     建筑机器人
 ├─ assets/
 │  ├─ site.css                   全站样式，包括手机布局
 │  ├─ site.js                    导航、语言按钮、首页主视觉
@@ -41,6 +44,38 @@
 | 左侧导航、社交链接、语言按钮 | `assets/site.js` |
 
 `engineering.html`、`research.html`、`commercialisation.html` 和 `education.html` 打开后会由 `assets/content.js` 根据 `content.json` 重新生成主要内容。因此，改这些 HTML 中的占位文字不会改变最终显示。项目详情页的标题和介绍也会被 `assets/project.js` 用 `content.json` 中的内容更新。`content.json` 中的 `pages.index`、`pages.publications` 和 `pages.contact` 目前不控制对应的公开页面。
+
+## 四个项目分别在哪里
+
+所有项目都在 `assets/content.json` 的 `projects` 数组中。用 `id` 找到对应项目；这个记录的 `title` 和 `text` 同时用于项目列表卡片和项目详情页。中文写在同一记录的 `zh.title` 和 `zh.text` 中。
+
+目前列表卡片与详情页共用同一段 `text`。如果你希望列表显示短摘要、详情页显示较长介绍，需要先把这两个字段拆开。
+
+| 项目 | `id` | 详情页 HTML | 所属列表 | 当前素材 |
+| --- | --- | --- | --- | --- |
+| EV battery disassembly（电池模组拆解） | `ev-battery` | [project-ev-battery.html](project-ev-battery.html) | Research | 3D 图、工作站照片、视频 |
+| Permanent-magnet motor disassembly | `pm-motor` | [project-pm-motor.html](project-pm-motor.html) | Research | 3D 图、工作站照片、视频 |
+| Automated welding and recoiling line | `welding` | [project-welding.html](project-welding.html) | Engineering Portfolio | 3D 图、产线照片、视频 |
+| Construction robotics | `construction` | [project-construction.html](project-construction.html) | Engineering Portfolio | 目前没有展示素材 |
+
+项目页面的内容分两处：
+
+```text
+assets/content.json → 项目标题、介绍，以及列表卡片文字
+project-*.html     → 项目状态与时间、图片／视频、结果数字、论文／专利链接
+assets/site.css    → 四个项目共用的排版样式
+```
+
+### 例子：修改电池模组拆解项目
+
+1. 在 `assets/content.json` 中搜索 `"id": "ev-battery"`，编辑同一项目对象里的 `title`、`text`、`zh.title` 和 `zh.text`。这也会改变 Research 页面中的该项目卡片。
+2. 运行 `powershell -ExecutionPolicy Bypass -File .\sync-content.ps1`，让本地预览使用新的文字。
+3. 打开 `project-ev-battery.html`：`case-period` 是项目阶段和时间；`case-showcase` 中有 3D 图、照片、视频三个选项卡；`case-results` 是 TRL、时间缩短和回收期；`case-reference` 是论文与专利。
+4. 如果只想调整这些内容的大小或间距，编辑 `assets/site.css` 中以 `.case-` 开头的规则。这个样式会影响其他项目页，改完后也打开它们检查。
+
+另外三个项目按表格中的 `id` 和 HTML 文件操作。`project-construction.html` 目前只有文字与结果数字；要加入图片或视频，需要在这个 HTML 页面增加素材区。
+
+项目 HTML 中的部分标签有 `data-en`、`data-zh` 两种文字。修改这类标签时，两种属性都要更新；只改标签中间的文字，页面加载后仍可能显示旧内容。
 
 ## 手动修改文字
 
