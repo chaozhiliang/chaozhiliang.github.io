@@ -4,6 +4,13 @@
     ? requested : navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
 
+  const projectId = new URLSearchParams(location.search).get('project');
+  const page = location.pathname.split('/').pop();
+  if (page === 'engineering.html' && projectId && !['ev-battery', 'pm-motor', 'welding', 'construction'].includes(projectId)) {
+    location.replace(`project-template.html?project=${encodeURIComponent(projectId)}&lang=${lang}`);
+    return;
+  }
+
   const labels = {
     'index.html': ['Home', '首页'],
     'engineering.html': ['Engineering Portfolio', '工程作品集'],
