@@ -14,14 +14,19 @@ const render = data => {
   document.title = `${item.title || 'Project'} | Chaozhi Liang`;
   const tabs = document.querySelector('.case-tabs'), panels = document.querySelector('.case-panels');
   const media = Array.isArray(project.media) ? project.media : [];
-  const views = media.length ? media : [{kind:'overview', title:lang === 'zh' ? '项目概览' : 'Project overview', text:item.text || ''}];
+  const labels = [
+    {kind:'cad', title:lang === 'zh' ? '三维模型' : '3D model'},
+    {kind:'image', title:lang === 'zh' ? '项目全景' : 'Project overview'},
+    {kind:'video', title:lang === 'zh' ? '运行视频' : 'In operation'}
+  ];
+  const views = labels.map(label => ({...label, ...(media.find(view => view.kind === label.kind) || {}), text:item.text || ''}));
   views.forEach((view, index) => {
     const viewItem = localise(view), tabId = `project-view-${index}`;
     const tab = make('button', viewItem.title || viewItem.kind, '');
     tab.type='button'; tab.setAttribute('role','tab'); tab.setAttribute('aria-controls',tabId); tab.setAttribute('aria-selected',String(index===0)); tab.tabIndex=index===0?0:-1;
     const panel=make('div',null,'case-panel'); panel.id=tabId; panel.setAttribute('role','tabpanel'); panel.setAttribute('aria-labelledby',tab.id||''); if(index)panel.hidden=true;
     const stage=make('div',null,'case-stage'); const url=safe(viewItem.url || '');
-    if(view.kind==='image' && url){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
+    if((view.kind==='image' || view.kind==='cad') && url){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
     else if(view.kind==='video' && url){const video=document.createElement('video');video.src=url;video.controls=true;video.playsInline=true;video.preload='metadata';stage.append(video)}
     else {const copy=make('p',viewItem.text || item.text,'case-stage-text');stage.append(copy)}
     panel.append(stage); if(viewItem.caption)panel.append(make('p',viewItem.caption,'case-caption')); tabs.append(tab); panels.append(panel);

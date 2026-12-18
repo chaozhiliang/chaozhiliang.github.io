@@ -1,0 +1,27 @@
+{
+  "id": "new-project",
+  "title": "New project title",
+  "text": "Short project description.",
+  "category": "Research",
+  "area": "research",
+  "period": "Project status · Month Year–present",
+  "link": "",
+  "linkLabel": "",
+  "media": [
+    { "kind": "cad", "url": "assets/new-project-cad.png", "title": "3D model" },
+    { "kind": "image", "url": "assets/new-project-overview.jpg", "title": "Project overview" },
+    { "kind": "video", "url": "assets/new-project-operation.mp4", "title": "In operation" }
+  ],
+  "zh": {
+    "title": "新项目标题",
+    "text": "项目简介。",
+    "category": "科研",
+    "period": "项目状态 · 年月–至今",
+    "linkLabel": "",
+    "media": [
+      { "title": "三维模型" },
+      { "title": "项目全景" },
+      { "title": "运行视频" }
+    ]
+  }
+}
