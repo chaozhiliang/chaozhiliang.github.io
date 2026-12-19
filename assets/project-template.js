@@ -32,6 +32,6 @@ const render = data => {
     panel.append(stage); if(viewItem.caption)panel.append(make('p',viewItem.caption,'case-caption')); tabs.append(tab); panels.append(panel);
     tab.onclick=()=>{tabs.querySelectorAll('[role=tab]').forEach((button,i)=>{const active=button===tab;button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;panels.children[i].hidden=!active})};
   });
-  const reference=document.querySelector('.case-reference'); if(item.link){reference.hidden=false;reference.append(make('span',lang==='zh'?'研究链接':'Research link'),document.createTextNode(' · '));const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.linkLabel || item.title || 'Open link';reference.append(a)}
+  const reference=document.querySelector('.case-reference'); if(item.link){reference.hidden=false;reference.append(make('span',lang==='zh'?'论文链接':'Paper link'),document.createTextNode(' · '));const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.linkLabel || item.title || 'Open paper';reference.append(a)}
 };
 if(location.protocol==='file:') render(window.__SITE_CONTENT__); else fetch('assets/content.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(()=>render(window.__SITE_CONTENT__));
