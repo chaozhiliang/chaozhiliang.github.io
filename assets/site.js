@@ -10,6 +10,12 @@
     location.replace(`project-template.html?project=${encodeURIComponent(projectId)}&lang=${lang}`);
     return;
   }
+  if (page === 'engineering.html') {
+    document.querySelectorAll('main section').forEach(section => {
+      const heading = section.querySelector('h2')?.textContent.trim();
+      if (heading === 'Interactive engineering models' || heading === '交互式工程模型') section.remove();
+    });
+  }
 
   const labels = {
     'index.html': ['Home', '首页'],

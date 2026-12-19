@@ -30,18 +30,6 @@ window.__SITE_CONTENT__ = {
             "text": "SolidWorks、Siemens NX、CATIA、GD&T、ANSYS、COMSOL、有限元、流体及磁场仿真、MATLAB、C++、Python、KUKA、Techman、Stäubli、ROS、RoboDK、Beckhoff PLC、力矩传感与柔顺控制。",
             "linkLabel": ""
           }
-        },
-        {
-          "title": "Interactive engineering models",
-          "text": "CAD and simulation visualisations will be added when suitable public-release assets are available.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "交互式工程模型",
-            "text": "待具备可公开发布的模型资源后，将加入 CAD 和仿真可视化。",
-            "linkLabel": ""
-          }
         }
       ],
       "zh": {
