@@ -25,11 +25,19 @@ const render = data => {
     const tab = make('button', viewItem.title || viewItem.kind, '');
     tab.type='button'; tab.setAttribute('role','tab'); tab.setAttribute('aria-controls',tabId); tab.setAttribute('aria-selected',String(index===0)); tab.tabIndex=index===0?0:-1;
     const panel=make('div',null,'case-panel'); panel.id=tabId; panel.setAttribute('role','tabpanel'); panel.setAttribute('aria-labelledby',tab.id||''); if(index)panel.hidden=true;
-    const stage=make('div',null,'case-stage'); const url=safe(viewItem.url || '');
-    if((view.kind==='image' || view.kind==='cad') && url){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
-    else if(view.kind==='video' && url){const video=document.createElement('video');video.src=url;video.controls=true;video.playsInline=true;video.preload='metadata';stage.append(video)}
-    else {const copy=make('p',viewItem.text || item.text,'case-stage-text');stage.append(copy)}
-    panel.append(stage); if(viewItem.caption)panel.append(make('p',viewItem.caption,'case-caption')); tabs.append(tab); panels.append(panel);
+    const url=safe(viewItem.url || '');
+    if(view.kind==='cad' && Array.isArray(project.modelSections)) {
+      const sections=make('div',null,'model-subsections');
+      project.modelSections.forEach(sectionData=>{const section=localise(sectionData);const block=make('section',null,'model-subsection');block.append(make('h3',section.title));const slot=make('div',null,'model-subsection-slot');if(section.text)slot.append(make('p',section.text,'case-stage-text'));block.append(slot);sections.append(block)});
+      panel.append(sections);
+    } else {
+      const stage=make('div',null,'case-stage');
+      if((view.kind==='image' || view.kind==='cad') && url){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
+      else if(view.kind==='video' && url){const video=document.createElement('video');video.src=url;video.controls=true;video.playsInline=true;video.preload='metadata';stage.append(video)}
+      else {const copy=make('p',viewItem.text || item.text,'case-stage-text');stage.append(copy)}
+      panel.append(stage); if(viewItem.caption)panel.append(make('p',viewItem.caption,'case-caption'));
+    }
+    tabs.append(tab); panels.append(panel);
     tab.onclick=()=>{tabs.querySelectorAll('[role=tab]').forEach((button,i)=>{const active=button===tab;button.setAttribute('aria-selected',String(active));button.tabIndex=active?0:-1;panels.children[i].hidden=!active})};
   });
   const reference=document.querySelector('.case-reference'); if(item.link){reference.hidden=false;reference.append(make('span',lang==='zh'?'论文链接':'Paper link'),document.createTextNode(' · '));const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.linkLabel || item.title || 'Open paper';reference.append(a)}

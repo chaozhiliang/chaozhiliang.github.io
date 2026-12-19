@@ -378,6 +378,10 @@ window.__SITE_CONTENT__ = {
       },
       "id": "magnetic-force-modelling",
       "media": [],
+      "modelSections": [
+        { "title": "Magnetomotive Force (MMF)", "text": "", "zh": { "title": "磁动势（MMF）", "text": "" } },
+        { "title": "Finite Element Analysis (FEA)", "text": "", "zh": { "title": "有限元分析（FEA）", "text": "" } }
+      ],
       "area": "research"
     },
     {

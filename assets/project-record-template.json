@@ -12,6 +12,10 @@
     { "kind": "image", "url": "assets/new-project-overview.jpg", "title": "Project overview" },
     { "kind": "video", "url": "assets/new-project-operation.mp4", "title": "In operation" }
   ],
+  "modelSections": [
+    { "title": "Magnetomotive Force (MMF)", "text": "", "zh": { "title": "磁动势（MMF）", "text": "" } },
+    { "title": "Finite Element Analysis (FEA)", "text": "", "zh": { "title": "有限元分析（FEA）", "text": "" } }
+  ],
   "zh": {
     "title": "新项目标题",
     "text": "项目简介。",
