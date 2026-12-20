@@ -365,22 +365,39 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Magnetic force modelling",
-      "text": "A physics-based model for safer robotic rotor extraction from permanent-magnet motors. It predicts how magnetic forces change as the rotor leaves the stator and guides a centred removal path that reduces peak force and helps protect reusable components.",
+      "text": "Magnetic force modelling for permanent-magnet systems. Magnetomotive force and finite element method predict field and force changes as a rotor moves through a stator. Validated against experiments, the framework supports centred, safer extraction and can be adapted to different motor geometries, materials and robotic disassembly tasks.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/40109934/",
       "linkLabel": "Robotic disassembly of permanent magnet electric motors",
       "image": "",
       "category": "Fundamental research",
       "zh": {
         "title": "磁力建模",
-        "text": "面向永磁电机安全转子抽取的物理模型。模型预测转子离开定子时的磁力变化，并引导居中抽取路径，降低峰值拆解力，保护可再利用零部件。",
+        "text": "面向永磁系统的磁力建模基础研究。结合磁动势法与有限元方法，预测转子通过定子时的磁场与磁力变化。模型经过实验验证，可适配不同电机几何结构、材料和机器人拆解任务，支持居中且更安全的转子抽取。",
         "linkLabel": "永磁电机机器人拆解",
         "category": "基础研究"
       },
       "id": "magnetic-force-modelling",
-      "media": [],
+      "viewTitles": ["MMF", "FEA", "FE results"],
+      "media": [
+        {
+          "kind": "image",
+          "url": "assets/magnetic-force-slides/slide-2.png",
+          "alt": "Finite-element model domains and governing equations"
+        },
+        {
+          "kind": "video",
+          "url": "assets/magnetic-force-slides/slide-3.png",
+          "imageOnly": true,
+          "alt": "Finite-element magnetic flux-density results"
+        }
+      ],
       "modelSections": [
-        { "title": "Magnetomotive Force (MMF)", "text": "", "zh": { "title": "磁动势（MMF）", "text": "" } },
-        { "title": "Finite Element Analysis (FEA)", "text": "", "zh": { "title": "有限元分析（FEA）", "text": "" } }
+        {
+          "mediaLayout": "slide",
+          "media": [
+            { "kind": "image", "url": "assets/magnetic-force-slides/slide-1.png", "alt": "Magnetic-force equations and symbol definitions" }
+          ]
+        }
       ],
       "area": "research"
     },

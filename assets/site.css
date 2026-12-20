@@ -64,13 +64,29 @@ body:has(.home-video-hero) main>h1{display:none}
 .case-tabs{display:flex;gap:8px;overflow-x:auto;border-bottom:1px solid var(--line)}
 .case-tabs button{flex:none;font:inherit;font-size:16px;font-weight:600;color:var(--accent);background:transparent;border:0;border-bottom:3px solid transparent;padding:9px 15px;cursor:pointer}
 .case-tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
-.case-panel{min-width:0}
+.case-panels{overflow:hidden}
+.case-panel{min-width:0;height:100%;overflow:auto}
 .case-panel[hidden]{display:none}
 .case-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
 .case-stage-text{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:clamp(24px,8vw,96px);text-align:center;font-size:clamp(18px,2.4vw,30px);line-height:1.45;color:var(--ink);background:linear-gradient(135deg,#f3f6f7,#fff)}
 .model-subsections{display:grid;gap:28px;padding-top:24px}
 .model-subsection h3{margin:0 0 10px;font-size:22px;color:var(--ink)}
 .model-subsection-slot{min-height:180px;border:1px dashed var(--line);background:#fafbfb}
+.model-subsection-slot.has-media{min-height:0;border:0;background:transparent}
+.model-subsection-media{margin:0 0 20px;background:#fff}
+.model-subsection-media img{display:block;width:100%;height:auto;max-height:720px;object-fit:contain}
+.model-subsection-media figcaption{margin-top:8px;color:var(--muted);font-size:14px}
+.model-subsection-slot.hero-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.model-subsection-slot.hero-grid .model-subsection-media:first-child{grid-column:1/-1}
+.model-subsection-slot.hero-grid .model-subsection-media{margin:0}
+.model-subsection-slot.hero-grid .model-subsection-media:not(:first-child){height:420px;display:flex;flex-direction:column;overflow:hidden}
+.model-subsection-slot.hero-grid .model-subsection-media:not(:first-child) img{position:static;flex:1;min-height:0;width:100%;height:auto;max-height:none;object-fit:contain}
+.model-subsection-slot.hero-grid .model-subsection-media:not(:first-child) figcaption{flex:none}
+.model-subsections--slides{gap:12px;padding-top:0}
+.model-subsection-slot.slide{min-height:0;border:0;background:#fff}
+.model-subsection-slot.slide .model-subsection-media{margin:0}
+.model-subsection-slot.slide .model-subsection-media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:760px){.model-subsection-slot.hero-grid{grid-template-columns:1fr}.model-subsection-slot.hero-grid .model-subsection-media:first-child{grid-column:auto}}
 .case-stage img,.case-stage video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain}
 .case-stage--model{background:linear-gradient(to bottom,transparent 12%,#fff 90%),linear-gradient(to right,#fefefe 25%,#eff0f5 50%,#dee1eb 75%,#e8ebf1)}
 .case-stage--model img{transform:scale(1.04)}
@@ -79,6 +95,10 @@ body:has(.home-video-hero) main>h1{display:none}
 .case-stage--photo{background:#dce3e5}
 .case-stage--photo img{object-fit:cover}
 .case-stage--battery-photo{background:#e5e9eb}
+.case-stage--split{display:grid;grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;aspect-ratio:16/9;overflow:hidden;background:#fff}
+.case-stage--split .case-gallery-item{position:relative;min-height:0;aspect-ratio:auto;overflow:hidden;margin:0;background:#fff}
+.case-stage--split .case-gallery-item img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:contain}
+.case-stage--split figcaption{margin-top:8px;color:var(--muted);font-size:14px}
 .case-stage--battery-photo::before{content:"";position:absolute;inset:0;background:url("ev-battery-cell.jpg") center/cover;filter:blur(18px);transform:scale(1.1)}
 .case-stage--battery-photo img{z-index:1;object-fit:contain}
 .case-stage--video{background:#172832}
