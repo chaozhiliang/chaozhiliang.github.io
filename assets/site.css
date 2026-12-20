@@ -83,6 +83,7 @@ body:has(.home-video-hero) main>h1{display:none}
 .model-subsection-slot.hero-grid .model-subsection-media:not(:first-child) img{position:static;flex:1;min-height:0;width:100%;height:auto;max-height:none;object-fit:contain}
 .model-subsection-slot.hero-grid .model-subsection-media:not(:first-child) figcaption{flex:none}
 .model-subsections--slides{gap:12px;padding-top:0}
+.model-subsections--slides .model-subsection{margin-top:0}
 .model-subsection-slot.slide{min-height:0;border:0;background:#fff}
 .model-subsection-slot.slide .model-subsection-media{margin:0}
 .model-subsection-slot.slide .model-subsection-media img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}

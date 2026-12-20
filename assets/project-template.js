@@ -15,11 +15,13 @@ const render = data => {
   const tabs = document.querySelector('.case-tabs'), panels = document.querySelector('.case-panels');
   const media = Array.isArray(project.media) ? project.media : [];
   const viewTitles = Array.isArray(item.viewTitles) ? item.viewTitles : [];
-  const labels = [
-    {kind:'cad', title:viewTitles[0] || (lang === 'zh' ? '三维模型' : '3D model')},
-    {kind:'image', title:viewTitles[1] || (lang === 'zh' ? '项目全景' : 'Project overview')},
-    {kind:'video', title:viewTitles[2] || (lang === 'zh' ? '运行视频' : 'In operation')}
-  ];
+  const viewOrder = Array.isArray(item.viewOrder) ? item.viewOrder : ['cad', 'image', 'video'];
+  const defaultTitles = {
+    cad: lang === 'zh' ? '三维模型' : '3D model',
+    image: lang === 'zh' ? '项目全景' : 'Project overview',
+    video: lang === 'zh' ? '运行视频' : 'In operation'
+  };
+  const labels = viewOrder.map((kind, index) => ({kind, title:viewTitles[index] || defaultTitles[kind] || kind}));
   const views = labels.map(label => ({...label, ...(media.find(view => view.kind === label.kind) || {}), text:item.text || ''}));
   views.forEach((view, index) => {
     const viewItem = localise(view), tabId = `project-view-${index}`;

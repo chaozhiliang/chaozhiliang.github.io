@@ -402,6 +402,48 @@ window.__SITE_CONTENT__ = {
       "area": "research"
     },
     {
+      "title": "Robotic cutting",
+      "text": "Material adaptive robotic cutting for variable workpieces. A force feedback controller adjusts cutting speed in real time as material resistance changes. It increases feed speed in controlled steps when the cutting force is low, then returns to the preset speed when the force reaches the cutting limit. The process updates tool position and cutting depth throughout the cycle, supporting stable cutting across different materials and geometries.",
+      "link": "",
+      "linkLabel": "",
+      "image": "",
+      "category": "Fundamental research",
+      "zh": {
+        "title": "机器人切割",
+        "text": "面向机器人切割过程、力控工具与可适配任务规划的基础研究。",
+        "linkLabel": "",
+        "category": "基础研究"
+      },
+      "id": "robotic-cutting",
+      "viewOrder": ["cad", "video", "image"],
+      "viewTitles": ["3D model", "In operation", "Results"],
+      "media": [
+        {
+          "kind": "video",
+          "url": "assets/robotic-cutting/robotic-cutting-operation.mp4",
+          "alt": "Robot cutting a dummy coil at a fixed speed and 0.55 mm depth of cut"
+        },
+        {
+          "kind": "image",
+          "url": "assets/robotic-cutting/robotic-cutting-overview.jpg",
+          "alt": "Robotic and manual milling results on a dummy coil"
+        }
+      ],
+      "modelSections": [
+        {
+          "mediaLayout": "slide",
+          "media": [
+            {
+              "kind": "image",
+              "url": "assets/robotic-cutting/robotic-cutting-cad.png",
+              "alt": "Robotic cutting tool and programmed cutting path"
+            }
+          ]
+        }
+      ],
+      "area": "research"
+    },
+    {
       "title": "Automated Welding and Recoiling Line for Recovered Silicon Steel",
       "text": "A 15-metre automated line turns reclaimed silicon-steel sheets into reusable coils. It achieves approximately 99% welding success and two tonnes per day, with no major breakdowns in four years of operation.",
       "link": "",
