@@ -283,7 +283,7 @@
       "linkLabel": "Robotic disassembly of permanent magnet electric motors",
       "image": "",
       "category": "Fundamental research",
-      "period": "Sep 2021–Apr 2024",
+      "period": "Fundamental research · Sep 2021–Apr 2024",
       "zh": {
         "title": "磁力建模",
         "text": "面向永磁系统的磁力建模基础研究。结合磁动势法与有限元方法，预测转子通过定子时的磁场与磁力变化。模型经过实验验证，可适配不同电机几何结构、材料和机器人拆解任务，支持居中且更安全的转子抽取。",
@@ -322,7 +322,7 @@
       "linkLabel": "",
       "image": "",
       "category": "Fundamental research",
-      "period": "Sep 2023–May 2024",
+      "period": "Fundamental research · Sep 2023–May 2024",
       "zh": {
         "title": "机器人切割",
         "text": "面向机器人切割过程、力控工具与可适配任务规划的基础研究。",
@@ -364,12 +364,13 @@
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Automation",
+      "category": "Mechanical design",
+      "period": "Feb 2020–Sep 2020",
       "zh": {
         "title": "回收硅钢片自动焊接与收卷生产线",
         "text": "这条 15 米自动产线将回收硅钢片加工成可再利用的卷材。焊接成功率约 99%，日产量约两吨，运行四年无重大故障。",
         "linkLabel": "",
-        "category": "自动化"
+        "category": "机械设计"
       },
       "id": "welding",
       "media": [],
@@ -382,14 +383,66 @@
       "linkLabel": "",
       "image": "",
       "category": "Mechanical design",
+      "period": "Pilot finished · Feb 2020–Sep 2020",
       "zh": {
         "title": "建筑机器人",
         "text": "面向建筑应用的三类机器人平台：涂胶机器人、运输机器人和液压机械臂。机械设计、结构与流体仿真以及原型验证支持了设备开发。",
         "linkLabel": "",
-        "category": "机械设计"
+        "category": "机械设计",
+        "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "construction",
       "media": [],
+      "area": "engineering"
+    },
+    {
+      "title": "Automated sand container",
+      "text": "A modular storage and handling concept for sand and other bulk materials. The patented device combines a support frame, a circumferential storage bin assembled from connected unit bodies, dedicated feed and discharge openings, and a filter above the inlet to improve containment and make the unit easier to transport between work areas.",
+      "link": "https://patents.google.com/patent/CN212830447U/en?oq=CN212830447",
+      "linkLabel": "CN212830447U",
+      "linkType": "patent",
+      "image": "",
+      "category": "Mechanical design",
+      "period": "Pilot finished · Feb 2020–Sep 2020",
+      "zh": {
+        "title": "自动化砂料储存装置",
+        "text": "面向砂料及其他散装材料的模块化储存与搬运设计。该专利装置由支撑框架、沿周向连接的模块化储料仓、独立的进料口和出料口，以及位于进料口上方的过滤组件组成，旨在改善材料收纳并提升装置在不同作业区域之间的运输便利性。",
+        "linkLabel": "CN212830447U",
+        "category": "机械设计",
+        "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
+      },
+      "id": "automated-sand-container",
+      "viewOrder": ["cad", "image"],
+      "viewTitles": ["3D model", "Project overview"],
+      "results": [
+        {
+          "value": "TRL 9",
+          "label": "Construction-site testing",
+          "zh": {"label": "施工现场验证"}
+        },
+        {
+          "value": "2 t",
+          "label": "Sand load capacity",
+          "zh": {"label": "砂料装载能力"}
+        },
+        {
+          "value": "Auto-load",
+          "label": "Transport robots",
+          "zh": {"value": "自动装载", "label": "运输机器人"}
+        }
+      ],
+      "media": [
+        {
+          "kind": "cad",
+          "url": "assets/automated-sand-container-3d-model.png",
+          "alt": "3D CAD model of the automated sand container"
+        },
+        {
+          "kind": "image",
+          "url": "assets/automated-sand-container-overview.jpg",
+          "alt": "Automated sand container prototype on site"
+        }
+      ],
       "area": "engineering"
     }
   ]

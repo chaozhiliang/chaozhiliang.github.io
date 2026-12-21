@@ -69,6 +69,7 @@ const render = data => {
   const syncPanelWindow=()=>{const width=tabs.getBoundingClientRect().width;if(width)panels.style.height=`${width*9/16}px`};
   syncPanelWindow();
   if(window.ResizeObserver){const observer=new ResizeObserver(syncPanelWindow);observer.observe(tabs)}else window.addEventListener('resize',syncPanelWindow);
-  const reference=document.querySelector('.case-reference'); if(item.link){reference.hidden=false;reference.append(make('span',lang==='zh'?'论文链接':'Paper link'),document.createTextNode(' · '));const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.linkLabel || item.title || 'Open paper';reference.append(a)}
+  const results=document.querySelector('.case-results'); if(Array.isArray(project.results)&&project.results.length){results.hidden=false;results.replaceChildren(...project.results.map(result=>{const localResult=lang==='zh'?{...result,...(result.zh||{})}:result;const card=make('div');card.append(make('strong',localResult.value||''),make('span',localResult.label||''));return card}))}
+  const reference=document.querySelector('.case-reference'); if(item.link){reference.hidden=false;const isPatent=item.linkType==='patent';reference.append(make('span',isPatent?(lang==='zh'?'专利链接':'Patent link'):(lang==='zh'?'论文链接':'Paper link')),document.createTextNode(' · '));const a=document.createElement('a');a.href=item.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent=item.linkLabel || item.title || (isPatent?'Open patent':'Open paper');reference.append(a)}
 };
 if(location.protocol==='file:') render(window.__SITE_CONTENT__); else fetch('assets/content.json',{cache:'no-store'}).then(r=>r.json()).then(render).catch(()=>render(window.__SITE_CONTENT__));
