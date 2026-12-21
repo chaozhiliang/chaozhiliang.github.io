@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const vm = require('node:vm');
 
 const source = fs.readFileSync('assets/site.js', 'utf8');
-const pages = ['index.html', 'engineering.html', 'research.html', 'publications.html', 'commercialisation.html', 'education.html'];
+const pages = ['index.html', 'engineering.html', 'research.html', 'publications.html', 'commercialisation.html'];
 
 function check(page, lang) {
   const location = new URL(`file:///C:/site/${page}?lang=${lang}`);

@@ -22,10 +22,11 @@
     'engineering.html': ['Engineering Portfolio', '工程作品集'],
     'research.html': ['Research', '科研'],
     'publications.html': ['Publications & Patents', '出版物与专利'],
-    'commercialisation.html': ['Commercialisation', '技术商业化'],
-    'education.html': ['Education & Teaching', '教育与教学']
+    'commercialisation.html': ['Commercialisation', '技术商业化']
   };
   const aside = document.querySelector('aside');
+  const educationLink = aside.querySelector('nav a[href="education.html"]');
+  if (educationLink && typeof educationLink.remove === 'function') educationLink.remove();
   for (const link of aside.querySelectorAll('.brand, nav a[href]')) {
     const target = new URL(link.getAttribute('href'), location.href);
     const file = target.pathname.split('/').pop();

@@ -18,20 +18,7 @@
       "title": "Engineering portfolio",
       "subtitle": "Robotic systems, automation and mechanical design",
       "intro": "Explore selected projects across industrial robotics, manufacturing automation and mechanical engineering.",
-      "sections": [
-        {
-          "title": "Technical skills",
-          "text": "SolidWorks, Siemens NX, CATIA, GD&T, ANSYS, COMSOL, FEA, CFD, magnetics, MATLAB, C++, Python, KUKA, Techman, Stäubli, ROS, RoboDK, Beckhoff PLC, force/torque sensing and compliant control.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "技术技能",
-            "text": "SolidWorks、Siemens NX、CATIA、GD&T、ANSYS、COMSOL、有限元、流体及磁场仿真、MATLAB、C++、Python、KUKA、Techman、Stäubli、ROS、RoboDK、Beckhoff PLC、力矩传感与柔顺控制。",
-            "linkLabel": ""
-          }
-        }
-      ],
+      "sections": [],
       "zh": {
         "label": "工程作品集",
         "title": "工程作品集",
@@ -154,80 +141,6 @@
         "title": "技术商业化",
         "subtitle": "从科研原型到工业应用",
         "intro": "通过市场调研、原型开发与技术转移，将学术机器人研究与实际工业需求相结合。"
-      }
-    },
-    "education": {
-      "label": "Education & Teaching",
-      "title": "Education & teaching",
-      "subtitle": "Mechanical engineering and robotics",
-      "intro": "",
-      "sections": [
-        {
-          "title": "PhD in Mechanical Engineering (Robotics)",
-          "text": "University of Birmingham | Nov 2021 – May 2025. Thesis: Robotic Disassembly of a Permanent Magnet DC Brushless Motor.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "机械工程博士（机器人）",
-            "text": "英国伯明翰大学 | 2021.11–2025.05。论文：永磁直流无刷电机机器人拆解。",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "MSc in Advanced Mechanical Engineering (Distinction)",
-          "text": "University of Birmingham | 2018–2019",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "高级机械工程硕士（优秀等级）",
-            "text": "英国伯明翰大学 | 2018–2019",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "BEng (Hons) Automotive Engineering (First Class)",
-          "text": "Coventry University | 2014–2018",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "汽车工程学士（一等荣誉）",
-            "text": "考文垂大学 | 2014–2018",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "BEng in Mechanical Engineering",
-          "text": "Guilin University of Electronic Technology | 2014–2018",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "机械工程学士",
-            "text": "桂林电子科技大学 | 2014–2018",
-            "linkLabel": ""
-          }
-        },
-        {
-          "title": "Teaching and supervision",
-          "text": "Mechanical engineering teaching, robotics research and student project supervision.",
-          "link": "",
-          "linkLabel": "",
-          "image": "",
-          "zh": {
-            "title": "教学与指导",
-            "text": "机械工程教学、机器人研究及学生项目指导。",
-            "linkLabel": ""
-          }
-        }
-      ],
-      "zh": {
-        "label": "教育与教学",
-        "title": "教育与教学",
-        "subtitle": "机械工程与机器人技术",
-        "intro": ""
       }
     },
     "contact": {
@@ -370,6 +283,7 @@
       "linkLabel": "Robotic disassembly of permanent magnet electric motors",
       "image": "",
       "category": "Fundamental research",
+      "period": "Sep 2021–Apr 2024",
       "zh": {
         "title": "磁力建模",
         "text": "面向永磁系统的磁力建模基础研究。结合磁动势法与有限元方法，预测转子通过定子时的磁场与磁力变化。模型经过实验验证，可适配不同电机几何结构、材料和机器人拆解任务，支持居中且更安全的转子抽取。",
@@ -408,6 +322,7 @@
       "linkLabel": "",
       "image": "",
       "category": "Fundamental research",
+      "period": "Sep 2023–May 2024",
       "zh": {
         "title": "机器人切割",
         "text": "面向机器人切割过程、力控工具与可适配任务规划的基础研究。",
@@ -461,8 +376,8 @@
       "area": "engineering"
     },
     {
-      "title": "Construction robotics",
-      "text": "Mechanical design and prototype validation for three construction-robotics platforms: an adhesive robot, a transport robot and a hydraulic arm. Structural and fluid simulations supported their development.",
+      "title": "Outdoor transportation robotics for construction sites",
+      "text": "Design and validation of a mobile robot chassis for construction-site transport. A polygonal-linkage adjustment mechanism links paired wheels so they move synchronously in opposite directions, adapting to uneven terrain. The chassis improves obstacle, gap and slope crossing while maintaining stable outdoor mobility, with hydraulic and mechanical linkage options.",
       "link": "",
       "linkLabel": "",
       "image": "",

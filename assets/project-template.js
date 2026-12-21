@@ -58,7 +58,7 @@ const render = data => {
         const stage=make('div',null,'case-stage');
         if((view.kind==='image' || view.kind==='cad') && url){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
         else if(view.kind==='video' && url && viewItem.imageOnly){const img=document.createElement('img');img.src=url;img.alt=viewItem.title||item.title;img.loading='lazy';stage.append(img)}
-        else if(view.kind==='video' && url){const video=document.createElement('video');video.src=url;video.controls=true;video.playsInline=true;video.preload='metadata';stage.append(video)}
+        else if(view.kind==='video' && url){const video=document.createElement('video');video.src=url;video.controls=true;video.playsInline=true;video.preload='metadata';video.muted=true;video.defaultMuted=true;stage.append(video)}
         else {const copy=make('p',viewItem.text || item.text,'case-stage-text');stage.append(copy)}
         panel.append(stage); if(viewItem.caption)panel.append(make('p',viewItem.caption,'case-caption'));
       }

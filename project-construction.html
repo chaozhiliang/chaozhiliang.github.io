@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Construction robotics projects by Chaozhi Liang">
-  <title>Construction robotics | Chaozhi Liang</title>
+  <meta name="description" content="Outdoor transportation robotics for construction sites by Chaozhi Liang">
+  <title>Outdoor transportation robotics for construction sites | Chaozhi Liang</title>
   <link rel="stylesheet" href="assets/site.css?v=20261212">
   <script defer src="assets/site.js?v=20261212"></script>
   <script defer src="assets/content-local.js?v=20261212"></script>
@@ -25,14 +25,34 @@
 
   <main class="case-page">
     <div class="case-intro">
-      <h1 data-en="Construction robotics" data-zh="建筑机器人">Construction robotics</h1>
-      <p data-en="Mechanical design and prototype validation for three construction-robotics platforms: an adhesive robot, a transport robot and a hydraulic arm. Structural and fluid simulations supported their development." data-zh="面向建筑应用的三类机器人平台：涂胶机器人、运输机器人和液压机械臂。机械设计、结构与流体仿真以及原型验证支持了设备开发。">Mechanical design and prototype validation for three construction-robotics platforms: an adhesive robot, a transport robot and a hydraulic arm. Structural and fluid simulations supported their development.</p>
+      <h1 data-en="Outdoor transportation robotics for construction sites" data-zh="建筑工地户外运输机器人">Outdoor transportation robotics for construction sites</h1>
+      <p data-en="Design and validation of a mobile robot chassis for construction-site transport. A polygonal-linkage adjustment mechanism links paired wheels so they move synchronously in opposite directions, adapting to uneven terrain. The chassis improves obstacle, gap and slope crossing while maintaining stable outdoor mobility, with hydraulic and mechanical linkage options." data-zh="面向建筑工地运输的移动机器人底盘设计与验证。多边形连杆调节机构联动同排车轮，使其同步反向运动，从而适应不平整地形。底盘提升了越障、跨沟和爬坡能力，并通过液压与机械联动方案支持稳定的户外移动。">Design and validation of a mobile robot chassis for construction-site transport. A polygonal-linkage adjustment mechanism links paired wheels so they move synchronously in opposite directions, adapting to uneven terrain. The chassis improves obstacle, gap and slope crossing while maintaining stable outdoor mobility, with hydraulic and mechanical linkage options.</p>
     </div>
+    <section class="case-showcase" aria-label="Project views">
+      <div class="case-tabs" role="tablist" aria-label="Choose project view">
+        <button type="button" role="tab" aria-controls="construction-view-model" aria-selected="true" data-en="3D model" data-zh="三维模型">3D model</button>
+        <button type="button" role="tab" aria-controls="construction-view-overview" aria-selected="false" data-en="Project overview" data-zh="项目概览">Project overview</button>
+        <button type="button" role="tab" aria-controls="construction-view-operation" aria-selected="false" data-en="In operation" data-zh="运行视频">In operation</button>
+      </div>
+      <div class="case-panels">
+        <div class="case-panel" id="construction-view-model" role="tabpanel">
+          <div class="case-stage case-stage--model"><img src="assets/construction-robotics-3d-model.png" alt="3D CAD model of the outdoor construction-site transportation robot"></div>
+        </div>
+        <div class="case-panel" id="construction-view-overview" role="tabpanel" hidden>
+          <div class="case-stage"><img src="assets/construction-robotics-project-overview.jpg" alt="Outdoor construction-site transportation robot prototype"></div>
+        </div>
+        <div class="case-panel" id="construction-view-operation" role="tabpanel" hidden>
+          <div class="case-stage"><p class="case-stage-text" data-en="Operation video upload area" data-zh="运行视频上传区域">Operation video upload area</p></div>
+        </div>
+      </div>
+    </section>
     <div class="case-results" aria-label="Project results">
-      <div><strong>TRL 8</strong><span data-en="adhesive robot" data-zh="涂胶机器人">adhesive robot</span></div>
-      <div><strong>TRL 9</strong><span data-en="transport robot" data-zh="运输机器人">transport robot</span></div>
-      <div><strong>TRL 6</strong><span data-en="hydraulic arm" data-zh="液压机械臂">hydraulic arm</span></div>
+      <div><strong>TRL 9</strong><span data-en="construction onsite test" data-zh="建筑现场测试">construction onsite test</span></div>
+      <div><strong>48 hr</strong><span data-en="operating endurance" data-zh="续航时间">operating endurance</span></div>
+      <div><strong>10 cm</strong><span data-en="obstacle-crossing height" data-zh="越障高度">obstacle-crossing height</span></div>
+      <div><strong>400 kg+</strong><span data-en="payload capacity" data-zh="载荷能力">payload capacity</span></div>
     </div>
+    <p class="case-reference"><span data-en="Patent" data-zh="专利">Patent</span> · <a href="https://patents.google.com/patent/CN114987614A/en?oq=CN202110228744" target="_blank" rel="noopener noreferrer">CN114987614A ↗</a></p>
   </main>
 </body>
 </html>
