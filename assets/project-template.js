@@ -11,10 +11,12 @@ const render = data => {
   document.querySelector('.case-intro h1').textContent = item.title || 'Project';
   document.querySelector('.case-period').textContent = item.period || item.status || (lang === 'zh' ? item.category || '项目' : item.category || 'Project');
   document.querySelector('.case-description').textContent = item.text || '';
-  document.title = `${item.title || 'Project'} | Chaozhi Liang`;
+  document.title = `${item.title || 'Project'} | ${lang === 'zh' ? '梁朝智' : 'Chaozhi Liang'}`;
   const tabs = document.querySelector('.case-tabs'), panels = document.querySelector('.case-panels');
   const media = Array.isArray(project.media) ? project.media : [];
-  const viewTitles = Array.isArray(item.viewTitles) ? item.viewTitles : [];
+  const viewTitles = lang === 'zh' && Array.isArray(item.viewTitlesZh)
+    ? item.viewTitlesZh
+    : (Array.isArray(item.viewTitles) ? item.viewTitles : []);
   const viewOrder = Array.isArray(item.viewOrder) ? item.viewOrder : ['cad', 'image', 'video'];
   const defaultTitles = {
     cad: lang === 'zh' ? '三维模型' : '3D model',
