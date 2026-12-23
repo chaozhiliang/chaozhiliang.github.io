@@ -8,9 +8,9 @@
   <link rel="stylesheet" href="assets/site.css?v=20261212">
   <script defer src="assets/site.js?v=20261212"></script>
   <script defer src="assets/content-local.js?v=20261212-magnetic"></script>
-  <script defer src="assets/project.js?v=20261212-magnetic"></script>
+  <script defer src="assets/project.js?v=20261213-magnetic"></script>
 </head>
-<body class="project-case" data-project="magnetic-force-modelling">
+<body class="project-case" data-project="magnetic-force-modelling" data-static-media="true">
   <aside>
     <a class="brand" href="index.html">Chaozhi Liang</a>
     <nav aria-label="Main navigation">
@@ -30,21 +30,20 @@
     </div>
     <section class="case-showcase" aria-label="Research views">
       <div class="case-tabs" role="tablist" aria-label="Choose project view">
-        <button id="model-tab" type="button" role="tab" aria-controls="model-panel" aria-selected="true" tabindex="0" data-en="Magnetic-force model" data-zh="磁力模型">Magnetic-force model</button>
-        <button id="path-tab" type="button" role="tab" aria-controls="path-panel" aria-selected="false" tabindex="-1" data-en="Optimised extraction path" data-zh="优化抽取路径">Optimised extraction path</button>
-        <button id="paper-tab" type="button" role="tab" aria-controls="paper-panel" aria-selected="false" tabindex="-1" data-en="Research paper" data-zh="研究论文">Research paper</button>
+        <button id="model-tab" type="button" role="tab" aria-controls="model-panel" aria-selected="true" tabindex="0" data-en="MMF" data-zh="MMF">MMF</button>
+        <button id="path-tab" type="button" role="tab" aria-controls="path-panel" aria-selected="false" tabindex="-1" data-en="FEA" data-zh="FEA">FEA</button>
+        <button id="paper-tab" type="button" role="tab" aria-controls="paper-panel" aria-selected="false" tabindex="-1" data-en="FE results" data-zh="FE results">FE results</button>
       </div>
       <div id="model-panel" class="case-panel" role="tabpanel" aria-labelledby="model-tab">
-        <div class="case-stage"><p class="case-stage-text" data-en="The model predicts the magnetic forces acting during rotor extraction and identifies the force-balanced region for robotic motion planning." data-zh="模型预测转子抽取过程中的磁力，并识别适合机器人运动规划的受力平衡区域。">The model predicts the magnetic forces acting during rotor extraction and identifies the force-balanced region for robotic motion planning.</p></div>
+        <div class="case-stage"><img src="assets/magnetic-force-slides/slide-1.png" alt="Magnetomotive-force geometry and equations for the permanent-magnet system"></div>
       </div>
       <div id="path-panel" class="case-panel" role="tabpanel" aria-labelledby="path-tab" hidden>
-        <div class="case-stage"><p class="case-stage-text" data-en="A centred removal path keeps the rotor clear of the stator, reducing peak disassembly force by 49% versus an off-centred path." data-zh="居中抽取路径使转子避开定子，相比偏心路径可将峰值拆解力降低 49%。">A centred removal path keeps the rotor clear of the stator, reducing peak disassembly force by 49% versus an off-centred path.</p></div>
+        <div class="case-stage"><img src="assets/magnetic-force-slides/slide-2.png" alt="Finite-element domains and magnetic-field equations"></div>
       </div>
       <div id="paper-panel" class="case-panel" role="tabpanel" aria-labelledby="paper-tab" hidden>
-        <div class="case-stage"><p class="case-stage-text"><a href="https://pubmed.ncbi.nlm.nih.gov/40109934/" target="_blank" rel="noopener noreferrer" data-en="Robotic disassembly of permanent magnet electric motors ↗" data-zh="永磁电机机器人拆解 ↗">Robotic disassembly of permanent magnet electric motors ↗</a></p></div>
+        <div class="case-stage"><img src="assets/magnetic-force-slides/slide-3.png" alt="Finite-element magnetic-flux-density results during rotor extraction"></div>
       </div>
     </section>
   </main>
 </body>
 </html>
-
