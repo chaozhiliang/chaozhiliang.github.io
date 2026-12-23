@@ -53,7 +53,7 @@ if (projectId) {
 
     const gallery = document.createElement('section');
     gallery.className = 'case-media';
-    for (const item of project.media || []) {
+    for (const item of document.body.dataset.staticMedia === 'true' ? [] : project.media || []) {
       const path = location.protocol === 'file:' && item.url?.startsWith('/') ? item.url.slice(1) : item.url;
       if (!path) continue;
       let url;
