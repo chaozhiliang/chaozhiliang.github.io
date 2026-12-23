@@ -6,6 +6,8 @@
 
   const projectId = new URLSearchParams(location.search).get('project');
   const page = location.pathname.split('/').pop();
+  document.querySelectorAll('a[href="commercialisation.html"]').forEach(link => link.remove());
+  if (page === 'engineering.html' || page === 'research.html') document.body.classList.add('project-list-page');
   if (page === 'engineering.html' && projectId && !['ev-battery', 'pm-motor', 'welding', 'construction'].includes(projectId)) {
     location.replace(`project-template.html?project=${encodeURIComponent(projectId)}&lang=${lang}`);
     return;
@@ -90,10 +92,63 @@
     if (number) link.href = `https://patents.google.com/patent/${number}/en`;
   });
 
+  if (lang === 'zh' && document.body?.classList.contains('publications-page')) {
+    const sections = [...document.querySelectorAll('main .content-section')];
+    if (sections[0]?.querySelector('h2')) sections[0].querySelector('h2').textContent = '论文';
+    if (sections[1]?.querySelector('h2')) sections[1].querySelector('h2').textContent = '专利';
+    const patentTitles = [
+      '外壳拆卸工具',
+      '自动焊接装配生产线',
+      '自适应喷胶机构',
+      '带液压悬架系统的底盘',
+      '运输机器人单转向轮',
+      '背负式运输机器人并联悬架系统',
+      '运输机器人单转向轮',
+      '背负式运输机器人并联悬架系统',
+      '背负式运输机器人',
+      '可拆卸砂料储存装置',
+      '柔性货架'
+    ];
+    const patentDates = [
+      'WO2025172717 · 2025年2月',
+      'CN202210980855.X · 2022年4月',
+      'CN202110181087.7 · 2020年12月',
+      'CN202110228744.9 · 2020年11月',
+      'CN202011626633.5 · 2020年9月',
+      'CN202010448243.7 · 2020年9月',
+      'CN202030769917.4 · 2020年9月',
+      'CN202020266361.1 · 2020年9月',
+      'CN202023334666.0 · 2020年6月',
+      'CN202021760646.7 · 2020年6月',
+      'CN202010538248.9 · 2020年5月'
+    ];
+    [...(sections[1]?.querySelectorAll('article') || [])].forEach((article, index) => {
+      const title = article.querySelector('h3 strong');
+      const date = article.querySelector('p');
+      if (title && patentTitles[index]) title.textContent = patentTitles[index];
+      if (date && patentDates[index]) date.textContent = patentDates[index];
+    });
+  }
+
   if (!/\/index\.html$|\/$/.test(location.pathname)) return;
   const title = lang === 'zh' ? '面向智能制造与循环制造的机器人技术' : 'Robotics for intelligent and circular manufacturing';
   const main = document.querySelector('main');
   main.querySelector('h1').textContent = title;
+  const newsHeading = main.querySelector('section h2');
+  if (lang === 'zh' && newsHeading?.textContent.trim() === 'Last news') {
+    newsHeading.textContent = '最新消息';
+    const news = [...main.querySelectorAll('section article')];
+    const copy = [
+      '《Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing》发表于《Automation》期刊，7(6)，200。',
+      '《Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control》发表于 IEEE CASE 2026。',
+      '入选 2026 Dubai Future Solutions – Prototypes for Humanity 全球展示的 100 个项目。'
+    ];
+    const links = ['阅读论文 →', '查看论文 →', '探索技术商业化 →'];
+    news.forEach((article, index) => {
+      if (article.querySelector('p') && copy[index]) article.querySelector('p').textContent = copy[index];
+      if (article.querySelector('a') && links[index]) article.querySelector('a').textContent = links[index];
+    });
+  }
   const intro = main.querySelector('.intro');
   if (intro) { intro.textContent = ''; intro.hidden = true; }
   const video = document.createElement('video');
@@ -110,3 +165,4 @@
   hero.append(video, overlay);
   main.prepend(hero);
 })();
+
