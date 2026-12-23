@@ -17,5 +17,7 @@ These files are hosted with the website on GitHub Pages. Page code uses relative
 | Motor disassembly | Robotic cell photo | https://chaozhiliang.github.io/assets/motor-disassembly-cell.jpg |
 | Motor disassembly | Operation video | https://chaozhiliang.github.io/assets/motor-disassembly-operation.mp4 |
 | Long-load transport robot | Operation video | https://chaozhiliang.github.io/assets/construction-robotics-operation.mp4 |
+| General-purpose logistics robot | 3D model image | https://chaozhiliang.github.io/assets/general-logistics-robot-3d-model.png |
+| General-purpose logistics robot | Project overview photo | https://chaozhiliang.github.io/assets/general-logistics-robot-overview.jpg |
 
 Only media used by the public website is listed here. Original footage and editing previews remain local.
