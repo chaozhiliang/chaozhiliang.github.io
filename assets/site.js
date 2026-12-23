@@ -3,6 +3,8 @@
   const lang = requested === 'zh' || requested === 'en'
     ? requested : navigator.language.toLowerCase().startsWith('zh') ? 'zh' : 'en';
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  const displayName = lang === 'zh' ? '梁朝智' : 'Chaozhi Liang';
+  document.title = document.title.replaceAll('Chaozhi Liang', displayName);
 
   const projectId = new URLSearchParams(location.search).get('project');
   const page = location.pathname.split('/').pop();
@@ -27,6 +29,12 @@
     'commercialisation.html': ['Commercialisation', '技术商业化']
   };
   const aside = document.querySelector('aside');
+  const brand = aside.querySelector('.brand');
+  if (brand) brand.textContent = displayName;
+  const pageHeader = document.querySelector('main > header');
+  if (pageHeader && lang === 'zh') pageHeader.textContent = '梁朝智 · 机器人与智能制造';
+  const footer = document.querySelector('main > footer');
+  if (footer && lang === 'zh') footer.textContent = footer.textContent.replaceAll('Chaozhi Liang', displayName);
   const educationLink = aside.querySelector('nav a[href="education.html"]');
   if (educationLink && typeof educationLink.remove === 'function') educationLink.remove();
   for (const link of aside.querySelectorAll('.brand, nav a[href]')) {
@@ -165,4 +173,3 @@
   hero.append(video, overlay);
   main.prepend(hero);
 })();
-
