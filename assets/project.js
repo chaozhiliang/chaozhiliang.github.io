@@ -1,10 +1,11 @@
 const lang = document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
+const displayName = lang === 'zh' ? '梁朝智' : 'Chaozhi Liang';
 
 document.querySelectorAll('[data-en][data-zh]').forEach(el => {
   el.textContent = el.dataset[lang];
 });
 
-document.title = `${document.querySelector('h1').textContent} | Chaozhi Liang`;
+document.title = `${document.querySelector('h1').textContent} | ${displayName}`;
 
 const tabs = [...document.querySelectorAll('.case-tabs [role="tab"]')];
 function showTab(index) {
@@ -48,7 +49,7 @@ if (projectId) {
     const content = lang === 'zh' ? { ...project, ...project.zh } : project;
     document.querySelector('.case-intro h1').textContent = content.title;
     document.querySelector('.case-intro p:not(.case-period)').textContent = content.text;
-    document.title = `${content.title} | Chaozhi Liang`;
+    document.title = `${content.title} | ${displayName}`;
 
     const gallery = document.createElement('section');
     gallery.className = 'case-media';
