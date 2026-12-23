@@ -70,7 +70,6 @@ body:has(.home-video-hero) main>h1{display:none}
 .case-panel{min-width:0;height:100%;overflow:auto}
 .case-panel[hidden]{display:none}
 .case-stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
-.case-stage--portrait{width:min(100%,540px);aspect-ratio:9/16;margin-inline:auto;background:#f4f6f7}
 .case-stage-text{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:clamp(24px,8vw,96px);text-align:center;font-size:clamp(18px,2.4vw,30px);line-height:1.45;color:var(--ink);background:linear-gradient(135deg,#f3f6f7,#fff)}
 .model-subsections{display:grid;gap:28px;padding-top:24px}
 .model-subsection h3{margin:0 0 10px;font-size:22px;color:var(--ink)}
