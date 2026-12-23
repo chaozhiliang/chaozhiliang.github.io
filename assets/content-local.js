@@ -481,11 +481,6 @@ window.__SITE_CONTENT__ = {
           "value": "300 kg+",
           "label": "Payload capacity",
           "zh": {"label": "载荷能力"}
-        },
-        {
-          "value": "400 kg+",
-          "label": "Payload capacity",
-          "zh": {"label": "载荷能力"}
         }
       ],
       "media": [
