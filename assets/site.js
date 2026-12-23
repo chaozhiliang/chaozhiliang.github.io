@@ -49,14 +49,17 @@
   socials.className = 'sidebar-socials';
   for (const [label, href] of [
     ['LinkedIn', 'https://uk.linkedin.com/in/chaozhi-liang-72a4b8150'],
-    ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ']
+    ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ'],
+    [lang === 'zh' ? '邮箱' : 'Email', 'mailto:chaozhi.liang1@gmail.com']
   ]) {
     if (socials.childNodes.length) socials.append(' · ');
     const link = document.createElement('a');
     link.textContent = label;
     link.href = href;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
+    if (!href.startsWith('mailto:')) {
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+    }
     socials.append(link);
   }
   aside.querySelector('nav').before(socials);
@@ -148,10 +151,10 @@
     const news = [...main.querySelectorAll('section article')];
     const copy = [
       '《Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing》发表于《Automation》期刊，7(6)，200。',
-      '《Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control》发表于 IEEE CASE 2026。',
-      '入选 2026 Dubai Future Solutions – Prototypes for Humanity 全球展示的 100 个项目。'
+      '入选 2026 Dubai Future Solutions – Prototypes for Humanity 全球展示的 100 个项目。',
+      '《Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control》发表于 IEEE CASE 2026。'
     ];
-    const links = ['阅读论文 →', '查看论文 →', '探索技术商业化 →'];
+    const links = ['阅读论文 →', '探索技术商业化 →', '查看论文 →'];
     news.forEach((article, index) => {
       if (article.querySelector('p') && copy[index]) article.querySelector('p').textContent = copy[index];
       if (article.querySelector('a') && links[index]) article.querySelector('a').textContent = links[index];
@@ -173,3 +176,4 @@
   hero.append(video, overlay);
   main.prepend(hero);
 })();
+
