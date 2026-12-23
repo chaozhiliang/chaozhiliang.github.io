@@ -1,7 +1,7 @@
 window.__SITE_CONTENT__ = {
   "pages": {
     "index": {
-      "label": "Home ",
+      "label": "Home",
       "title": "Robotics for intelligent and circular manufacturing",
       "subtitle": "Chaozhi Liang, PhD | Robotics researcher & engineer",
       "intro": "",
@@ -58,7 +58,7 @@ window.__SITE_CONTENT__ = {
           "text": "1. A type of flexible shelf\nCN202010538248.9 · Invention · May 2020\n\n2. A type of dismountable sand container\nCN202021760646.7 · June 2020\n\n3. A type of backpack transport robot\nCN202023334666.0 · June 2020\n\n4. A type of parallel suspension system on backpack transport robot\nCN202010448243.7 · Invention · September 2020\n\n5. A type of parallel suspension system on backpack transport robot\nCN202020266361.1 · September 2020\n\n6. A type of single steering wheel on transport robot\nCN202011626633.5 · Invention · September 2020\n\n7. A type of single steering wheel on transport robot\nCN202030769917.4 · Appearance · September 2020\n\n8. A type of chassis with hydraulic suspension system\nCN202110228744.9 · Invention · November 2020\n\n9. A type of mechanism of adaptive adhesive sprayer\nCN202110181087.7 · Invention · December 2020\n\n10. A type of automatic welding assembling line\nCN202210980855.X · Invention · April 2022\n\n11. A casing removal tool\nWO2025172717 · February 2025",
           "zh": {
             "title": "专利",
-            "text": "1. 柔性货架\nCN202010538248.9 · 发明 · May 2020\n\n2. 可拆卸砂箱\nCN202021760646.7 · June 2020\n\n3. 背负式运输机器人\nCN202023334666.0 · June 2020\n\n4. 背负式运输机器人并联悬架系统\nCN202010448243.7 · 发明 · September 2020\n\n5. 背负式运输机器人并联悬架系统\nCN202020266361.1 · September 2020\n\n6. 运输机器人单转向轮\nCN202011626633.5 · 发明 · September 2020\n\n7. 运输机器人单转向轮\nCN202030769917.4 · 外观设计 · September 2020\n\n8. 液压悬架底盘\nCN202110228744.9 · 发明 · November 2020\n\n9. 自适应喷胶机构\nCN202110181087.7 · 发明 · December 2020\n\n10. 自动焊接生产线\nCN202210980855.X · 发明 · April 2022\n\n11. 外壳拆卸工具\nWO2025172717 · February 2025"
+            "text": "1. 柔性货架\nCN202010538248.9 · 发明 · 2020年5月\n\n2. 可拆卸砂料储存装置\nCN202021760646.7 · 2020年6月\n\n3. 背负式运输机器人\nCN202023334666.0 · 2020年6月\n\n4. 背负式运输机器人并联悬架系统\nCN202010448243.7 · 发明 · 2020年9月\n\n5. 背负式运输机器人并联悬架系统\nCN202020266361.1 · 2020年9月\n\n6. 运输机器人单转向轮\nCN202011626633.5 · 发明 · 2020年9月\n\n7. 运输机器人单转向轮\nCN202030769917.4 · 外观设计 · 2020年9月\n\n8. 带液压悬架系统的底盘\nCN202110228744.9 · 发明 · 2020年11月\n\n9. 自适应喷胶机构\nCN202110181087.7 · 发明 · 2020年12月\n\n10. 自动焊接装配生产线\nCN202210980855.X · 发明 · 2022年4月\n\n11. 外壳拆卸工具\nWO2025172717 · 2025年2月"
           }
         }
       ],
@@ -245,14 +245,14 @@ window.__SITE_CONTENT__ = {
   "projects": [
     {
       "title": "EV battery disassembly",
-      "text": "Designed and built from scratch, this robotic cell automates key steps in electric vehicle battery module disassembly. It combines custom fixtures and tools, robot programs, pneumatic and electrical systems, and a Beckhoff-based safety system. Prototype tests compared its processing time and projected operating costs with manual disassembly.",
+      "text": "Damaged or leaking end-of-life EV battery modules can be hazardous to dismantle, creating risks for operators and complicating recovery. This robotic cell automates key disassembly steps within an integrated safety system. Custom fixtures and tools, robot programmes, pneumatic and electrical systems, and Beckhoff-based safety controls coordinate the process. Prototype testing assessed cycle time and projected operating costs against manual disassembly.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "电动汽车电池拆解",
-        "text": "这套机器人工作站从零开始设计和制造，可自动完成电动汽车电池模组拆解中的关键步骤。系统集成了定制夹具和工具、机器人程序、气动与电气系统，以及基于 Beckhoff 的安全系统。原型测试将其处理时间和预计运行成本与人工拆解进行了比较。",
+        "text": "受损或发生泄漏的退役电动汽车电池模组具有拆解风险，既威胁操作人员安全，也增加了回收难度。这套机器人工作站将关键拆解步骤自动化，并集成安全系统。定制夹具与工具、机器人程序、气动和电气系统，以及基于 Beckhoff 的安全控制共同协调拆解流程。原型测试评估了其处理时间和预计运行成本，并与人工拆解进行比较。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -262,14 +262,14 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Permanent-magnet motor disassembly",
-      "text": "Designed and built from scratch, this integrated robotic cell recovers valuable components from end-of-life permanent-magnet motors. The system combines dual robots, custom fixtures, dedicated tooling and magnetic-force-aware extraction for safer removal of rotors, bearings and copper coils. Its modular architecture supports adaptation to different motor designs.",
+      "text": "End-of-life permanent-magnet motors contain valuable rare-earth magnets, copper, aluminium and steel, but recovering these materials is difficult when strong magnetic forces and closely assembled components complicate disassembly. This integrated robotic cell uses dual robots, custom fixtures and dedicated tools to recover key components. Magnetic-force-aware extraction is designed to support safer removal of rotors, bearings and copper coils, while the modular architecture allows adaptation to different motor designs.",
       "link": "",
       "linkLabel": "",
       "image": "",
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
-        "text": "这套一体化机器人工作站从零开始设计和制造，用于回收退役永磁电机中的高价值零部件。系统集成双机器人、定制夹具、专用工具和磁力辅助抽取，更安全地拆卸转子、轴承和铜线圈；模块化架构支持适配不同电机设计。",
+        "text": "退役永磁电机含有稀土磁体、铜、铝和钢等有价值材料，但强磁力和紧密装配的零部件会增加拆解难度。这套一体化机器人工作站采用双机器人、定制夹具和专用工具回收关键零部件。抽取过程考虑了磁力影响，旨在支持更安全地拆卸转子、轴承和铜线圈；模块化架构则便于适配不同电机设计。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -278,7 +278,7 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Magnetic force modelling",
-      "text": "Magnetic force modelling for permanent-magnet systems. Magnetomotive force and finite element method predict field and force changes as a rotor moves through a stator. Validated against experiments, the framework supports centred, safer extraction and can be adapted to different motor geometries, materials and robotic disassembly tasks.",
+      "text": "Magnetic forces change as a rotor moves through a stator, making controlled, centred extraction difficult and creating safety challenges for operators. This research framework combines magnetomotive-force modelling with finite element analysis to predict changes in magnetic fields and forces during extraction. Experimental results were used to validate the model. The framework supports safer rotor-removal planning and can be adapted to different motor geometries, materials and robotic disassembly tasks.",
       "link": "https://pubmed.ncbi.nlm.nih.gov/40109934/",
       "linkLabel": "Robotic disassembly of permanent magnet electric motors",
       "image": "",
@@ -286,12 +286,14 @@ window.__SITE_CONTENT__ = {
       "period": "Fundamental research · Sep 2021–Apr 2024",
       "zh": {
         "title": "磁力建模",
-        "text": "面向永磁系统的磁力建模基础研究。结合磁动势法与有限元方法，预测转子通过定子时的磁场与磁力变化。模型经过实验验证，可适配不同电机几何结构、材料和机器人拆解任务，支持居中且更安全的转子抽取。",
+        "text": "转子穿过定子时磁力会不断变化，使受控、居中的转子抽取更难实现，也给操作安全带来挑战。本研究将磁动势建模与有限元分析相结合，预测抽取过程中磁场和磁力的变化，并通过实验结果验证模型。该框架可支持更安全的转子拆卸方案规划，并可适配不同电机几何结构、材料和机器人拆解任务。",
         "linkLabel": "永磁电机机器人拆解",
-        "category": "基础研究"
+        "category": "基础研究",
+        "period": "基础研究 · 2021 年 9 月–2024 年 4 月"
       },
       "id": "magnetic-force-modelling",
       "viewTitles": ["MMF", "FEA", "FE results"],
+      "viewTitlesZh": ["磁动势", "有限元", "有限元结果"],
       "media": [
         {
           "kind": "image",
@@ -317,7 +319,7 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Robotic cutting",
-      "text": "Material adaptive robotic cutting for variable workpieces. A force feedback controller adjusts cutting speed in real time as material resistance changes. It increases feed speed in controlled steps when the cutting force is low, then returns to the preset speed when the force reaches the cutting limit. The process updates tool position and cutting depth throughout the cycle, supporting stable cutting across different materials and geometries.",
+      "text": "Reclaimed workpieces can vary in material and geometry, making it difficult to set cutting parameters in advance. This force-feedback method adjusts cutting speed in real time without requiring prior knowledge of the material properties. When cutting force is low, the controller increases feed speed in controlled steps; when force reaches the defined limit, it returns to the preset speed. Tool position and cutting depth are updated throughout the cycle to support stable cutting across different workpieces.",
       "link": "",
       "linkLabel": "",
       "image": "",
@@ -325,13 +327,15 @@ window.__SITE_CONTENT__ = {
       "period": "Fundamental research · Sep 2023–May 2024",
       "zh": {
         "title": "机器人切割",
-        "text": "面向机器人切割过程、力控工具与可适配任务规划的基础研究。",
+        "text": "回收工件的材料和几何形状可能各不相同，因此难以预先设定合适的切割参数。这种力反馈方法无需预先掌握材料特性，即可实时调整切割速度。当切削力较低时，控制器以受控步进提高进给速度；当切削力达到设定上限时，则恢复预设速度。系统在整个周期内持续更新工具位置和切削深度，以支持对不同工件进行稳定切割。",
         "linkLabel": "",
-        "category": "基础研究"
+        "category": "基础研究",
+        "period": "基础研究 · 2023 年 9 月–2024 年 5 月"
       },
       "id": "robotic-cutting",
       "viewOrder": ["cad", "video", "image"],
       "viewTitles": ["3D model", "In operation", "Results"],
+      "viewTitlesZh": ["三维模型", "运行视频", "结果"],
       "media": [
         {
           "kind": "video",
@@ -360,35 +364,36 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Automated Welding and Recoiling Line for Recovered Silicon Steel",
-      "text": "A 15-metre automated line turns reclaimed silicon-steel sheets into reusable coils. It achieves approximately 99% welding success and two tonnes per day, with no major breakdowns in four years of operation.",
+      "text": "Reclaimed silicon-steel sheets from transformer cores can be reused, but variations in sheet dimensions and positioning make the process difficult to automate. This 15-metre production line integrates cleaning, flattening, welding and recoiling to turn recovered sheets into reusable coils. It achieves approximately 99% welding success and a throughput of around two tonnes per day, with no major breakdowns reported over four years of operation.",
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Mechanical design",
+      "category": "Assembly line",
       "period": "Feb 2020–Sep 2020",
       "zh": {
         "title": "回收硅钢片自动焊接与收卷生产线",
-        "text": "这条 15 米自动产线将回收硅钢片加工成可再利用的卷材。焊接成功率约 99%，日产量约两吨，运行四年无重大故障。",
+        "text": "变压器铁芯中的回收硅钢片可以重新利用，但硅钢片尺寸和位置的变化增加了自动化处理难度。这条 15 米生产线集成清理、整平、焊接和收卷工序，将回收硅钢片加工成可再利用的卷材。生产线焊接成功率约为 99%，日产量约两吨；据报告，运行四年来未发生重大故障。",
         "linkLabel": "",
-        "category": "机械设计"
+        "category": "装配生产线",
+        "period": "机械设计 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "welding",
       "media": [],
       "area": "engineering"
     },
     {
-      "title": "Outdoor transportation robotics for construction sites",
-      "text": "Design and validation of a mobile robot chassis for construction-site transport. A polygonal-linkage adjustment mechanism links paired wheels so they move synchronously in opposite directions, adapting to uneven terrain. The chassis improves obstacle, gap and slope crossing while maintaining stable outdoor mobility, with hydraulic and mechanical linkage options.",
+      "title": "Long-load transport robot for construction sites",
+      "text": "Moving long materials such as pipes, window frames and doors is challenging on construction sites, where loose bricks and rubble can destabilise mobile robots. This chassis is designed to transport long, bulky loads while adapting to uneven ground. Its polygonal-linkage mechanism coordinates paired wheels in synchronised opposing motion to support obstacle, gap and slope traversal. Hydraulic and mechanical linkage options are available.",
       "link": "",
       "linkLabel": "",
       "image": "",
-      "category": "Mechanical design",
+      "category": "Transportation robotics",
       "period": "Pilot finished · Feb 2020–Sep 2020",
       "zh": {
-        "title": "建筑机器人",
-        "text": "面向建筑应用的三类机器人平台：涂胶机器人、运输机器人和液压机械臂。机械设计、结构与流体仿真以及原型验证支持了设备开发。",
+        "title": "建筑工地长物料运输机器人",
+        "text": "在建筑工地运输管道、门窗框等长尺寸物料具有挑战性，散落的砖块和碎石还可能影响移动机器人的稳定性。这款底盘面向长尺寸、大体积物料运输设计，并考虑了不平整地面的作业需求。多边形连杆机构协调成对车轮同步反向运动，以支持越障、跨缝和爬坡。设计提供液压和机械连杆两种方案。",
         "linkLabel": "",
-        "category": "机械设计",
+        "category": "运输机器人",
         "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "construction",
@@ -397,23 +402,24 @@ window.__SITE_CONTENT__ = {
     },
     {
       "title": "Automated sand container",
-      "text": "A modular storage and handling concept for sand and other bulk materials. The patented device combines a support frame, a circumferential storage bin assembled from connected unit bodies, dedicated feed and discharge openings, and a filter above the inlet to improve containment and make the unit easier to transport between work areas.",
+      "text": "Conventional welded sand containers can be large and heavy, making them difficult to move between work areas. This patented modular design combines a support frame with connected storage-bin sections, dedicated feed and discharge openings, and a filter above the inlet. It is designed to make the container easier to relocate and to integrate with a logistics robot for automated loading and unloading.",
       "link": "https://patents.google.com/patent/CN212830447U/en?oq=CN212830447",
       "linkLabel": "CN212830447U",
       "linkType": "patent",
       "image": "",
-      "category": "Mechanical design",
+      "category": "Robotics accessory",
       "period": "Pilot finished · Feb 2020–Sep 2020",
       "zh": {
         "title": "自动化砂料储存装置",
-        "text": "面向砂料及其他散装材料的模块化储存与搬运设计。该专利装置由支撑框架、沿周向连接的模块化储料仓、独立的进料口和出料口，以及位于进料口上方的过滤组件组成，旨在改善材料收纳并提升装置在不同作业区域之间的运输便利性。",
+        "text": "传统焊接式砂料储存装置体积大、重量高，难以在不同作业区域之间转运。这项专利的模块化设计将支撑框架与相互连接的储料仓模块、独立进出料口和进料口上方的过滤组件结合起来，旨在提升装置的转运便利性，并可与物流机器人配合实现自动上下料。",
         "linkLabel": "CN212830447U",
-        "category": "机械设计",
+        "category": "机器人配套设备",
         "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "automated-sand-container",
       "viewOrder": ["cad", "image"],
       "viewTitles": ["3D model", "Project overview"],
+      "viewTitlesZh": ["三维模型", "项目概览"],
       "results": [
         {
           "value": "TRL 9",
@@ -444,7 +450,59 @@ window.__SITE_CONTENT__ = {
         }
       ],
       "area": "engineering"
+    },
+    {
+      "title": "General-purpose logistics robot",
+      "text": "Limited turning space in construction-site rooms and narrow passages can restrict the movement of palletised materials. This logistics robot is designed to manoeuvre in confined areas, with the ability to rotate 360° on the spot and handle palletised loads. A 2D camera assists positioning to support automated loading and unloading.",
+      "link": "https://patents.google.com/patent/CN306478004S/en",
+      "linkLabel": "CN306478004",
+      "linkType": "patent",
+      "image": "",
+      "category": "Transportation robotics",
+      "period": "Pilot finished · Feb 2020–Dec 2020",
+      "zh": {
+        "title": "通用物流机器人",
+        "text": "建筑工地的房间和狭窄通道转向空间有限，可能影响托盘物料的移动。这款物流机器人面向受限空间作业设计，可原地旋转 360°，并配合托盘搬运物料。2D 相机辅助定位，以支持自动上下料。",
+        "linkLabel": "CN306478004",
+        "category": "运输机器人",
+        "period": "试点完成 · 2020 年 2 月–2020 年 12 月"
+      },
+      "id": "general-logistics-robot",
+      "viewOrder": ["cad", "image"],
+      "viewTitles": ["3D model", "Project overview"],
+      "viewTitlesZh": ["三维模型", "项目概览"],
+      "results": [
+        {
+          "value": "TRL 9",
+          "label": "Construction-site testing",
+          "zh": {"label": "施工现场测试"}
+        },
+        {
+          "value": "300 kg+",
+          "label": "Payload capacity",
+          "zh": {"label": "载荷能力"}
+        },
+        {
+          "value": "400 kg+",
+          "label": "Payload capacity",
+          "zh": {"label": "载荷能力"}
+        }
+      ],
+      "media": [
+        {
+          "kind": "cad",
+          "url": "assets/general-logistics-robot-3d-model.png",
+          "alt": "3D CAD model of the general-purpose logistics robot"
+        },
+        {
+          "kind": "image",
+          "url": "assets/general-logistics-robot-overview.jpg",
+          "alt": "General-purpose logistics robot operating on a construction site"
+        }
+      ],
+      "area": "engineering"
     }
   ]
 }
+
 
