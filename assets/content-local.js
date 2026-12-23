@@ -223,13 +223,13 @@ window.__SITE_CONTENT__ = {
         },
         {
           "title": "Professional email",
-          "text": "c.liang@bham.ac.uk",
-          "link": "mailto:c.liang@bham.ac.uk",
+          "text": "chaozhi.liang1@gmail.com",
+          "link": "mailto:chaozhi.liang1@gmail.com",
           "linkLabel": "Email",
           "image": "",
           "zh": {
             "title": "工作邮箱",
-            "text": "c.liang@bham.ac.uk",
+            "text": "chaozhi.liang1@gmail.com",
             "linkLabel": "发送邮件"
           }
         }
