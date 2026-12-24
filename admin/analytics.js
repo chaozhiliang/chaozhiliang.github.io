@@ -1,14 +1,65 @@
 (()=>{"use strict";
-const $=id=>document.getElementById(id);let current=null,connected=false,activePages="top";
-const demo={summary:{visitors:612,views:1842,pagesPerVisit:3.01},series:[38,55,43,68,59,83,72],topPage:"/engineering.html",topPageViews:324,pages:{top:[{path:"/",views:512,visitors:388},{path:"/engineering.html",views:324,visitors:241},{path:"/project-construction.html",views:194,visitors:143},{path:"/research.html",views:162,visitors:128},{path:"/publications.html",views:113,visitors:92}],entry:[{path:"/",views:351,visitors:351},{path:"/engineering.html",views:106,visitors:106},{path:"/research.html",views:65,visitors:65},{path:"/publications.html",views:42,visitors:42}],exit:[{path:"/engineering.html",views:134,visitors:118},{path:"/",views:121,visitors:108},{path:"/project-construction.html",views:76,visitors:69},{path:"/publications.html",views:51,visitors:46}]},sources:[{name:"Direct / bookmark",visitors:274},{name:"LinkedIn",visitors:182},{name:"Google",visitors:96},{name:"ResearchGate",visitors:60}],sessions:[{id:"S-7A3F",paths:["/","/engineering.html","/project-construction.html"],device:"Desktop",time:"Today, 10:42"},{id:"S-21C9",paths:["/research.html","/project-magnetic-force-modelling.html"],device:"Mobile",time:"Today, 09:18"},{id:"S-80D2",paths:["/","/publications.html"],device:"Desktop",time:"Yesterday, 21:06"},{id:"S-994B",paths:["/engineering.html","/project-welding.html"],device:"Tablet",time:"Yesterday, 16:35"}]};
+const $=id=>document.getElementById(id);
+const emptyData={summary:{visitors:0,views:0,pagesPerVisit:0},series:[],topPage:"—",topPageViews:0,pages:{top:[],entry:[],exit:[]},sources:[],sessions:[]};
+let current=emptyData;
+let connected=false,activePages="top";
 function say(text){$("status").textContent=text}
 function escapeHTML(s){return String(s??"").replace(/[&<>\"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
-function render(d,isDemo=false){current=d;$("visitors").textContent=Number(d.summary?.visitors||0).toLocaleString();$("views").textContent=Number(d.summary?.views||0).toLocaleString();$("perVisit").textContent=Number(d.summary?.pagesPerVisit||0).toFixed(1);$("topPage").textContent=d.topPage||"—";$("topPageViews").textContent=`${Number(d.topPageViews||0).toLocaleString()} views`;
-const vals=d.series||[],max=Math.max(1,...vals);$("trend").replaceChildren(...vals.map((n,i)=>{const g=document.createElement("div");g.className="bar-group";const b=document.createElement("i");b.className="bar";b.style.height=`${Math.max(4,Number(n)/max*90)}%`;b.title=`${n} pageviews`;const l=document.createElement("span");l.className="bar-label";l.textContent=vals.length===7?["Mon","Tue","Wed","Thu","Fri","Sat","Sun"][i]:String(i+1);g.append(b,l);return g}));
-renderPages(d.pages?.[activePages]||[],isDemo);const sourceMax=Math.max(1,...(d.sources||[]).map(x=>x.visitors));$("sources").replaceChildren(...(d.sources||[]).map(x=>{const row=document.createElement("div");row.className="source-row";row.innerHTML=`<span title="${escapeHTML(x.name)}">${escapeHTML(x.name)}</span><div class="source-track"><i style="width:${Math.max(4,x.visitors/sourceMax*100)}%"></i></div><b>${Number(x.visitors||0).toLocaleString()}</b>`;return row}));
-const sessions=$("sessions");sessions.replaceChildren(...(d.sessions||[]).map(s=>{const tr=document.createElement("tr");const journey=(s.paths||[]).map(p=>`<span class="session-path">${escapeHTML(p)}</span>`).join('<span class="session-arrow">›</span>');tr.innerHTML=`<td><span class="session-id">${escapeHTML(s.id)}</span></td><td class="sequence">${journey||"—"}</td><td><span class="device">${escapeHTML(s.device||"Unknown")}</span></td><td><span class="time">${escapeHTML(s.time||"")}</span></td>`;return tr}));if(isDemo)say("Preview data — sample figures only, not real visits.");}
-function renderPages(rows,isDemo){const body=$("pages");body.replaceChildren(...rows.map(x=>{const tr=document.createElement("tr");tr.innerHTML=`<td class="path">${escapeHTML(x.path)}</td><td>${Number(x.views||0).toLocaleString()}</td><td>${Number(x.visitors||0).toLocaleString()}</td>`;return tr}));if(!rows.length)body.innerHTML='<tr><td colspan="3" class="empty">No page data for this period.</td></tr>'}
-async function load(){const endpoint=$("endpoint").value.trim().replace(/\/$/,"");const key=$("adminKey").value;if(!endpoint||!key){say("Enter the collector address and admin key to load real data.");return}localStorage.setItem("portfolio.analytics.endpoint",endpoint);sessionStorage.setItem("portfolio.analytics.adminKey",key);say("Connecting to your analytics collector…");try{const r=await fetch(`${endpoint}/v1/stats?range=${$("range").value}d`,{headers:{"X-Analytics-Key":key},cache:"no-store"});if(!r.ok)throw Error(`HTTP ${r.status}`);const d=await r.json();connected=true;render(d,false);say("Connected — showing live data from your collector.")}catch(e){connected=false;say(`Could not load live analytics: ${e.message}. Preview remains available.`)}}
-$("connect").addEventListener("click",load);$("preview").addEventListener("click",()=>{connected=false;render(demo,true)});$("range").addEventListener("change",()=>{if(connected)load()});document.querySelectorAll("[data-pages]").forEach(b=>b.addEventListener("click",()=>{activePages=b.dataset.pages;document.querySelectorAll("[data-pages]").forEach(x=>x.classList.toggle("selected",x===b));renderPages(current?.pages?.[activePages]||[],!connected)}));
-const endpoint=localStorage.getItem("portfolio.analytics.endpoint");if(endpoint)$("endpoint").value=endpoint;const key=sessionStorage.getItem("portfolio.analytics.adminKey");if(key)$("adminKey").value=key;render(demo,true);if(endpoint&&key)load();
+function render(d,live=false){
+  current=d;
+  $("visitors").textContent=live?Number(d.summary?.visitors||0).toLocaleString():"—";
+  $("views").textContent=live?Number(d.summary?.views||0).toLocaleString():"—";
+  $("perVisit").textContent=live?Number(d.summary?.pagesPerVisit||0).toFixed(1):"—";
+  $("topPage").textContent=live?(d.topPage||"—"):"—";
+  $("topPageViews").textContent=live?`${Number(d.topPageViews||0).toLocaleString()} views`:"Waiting for live data";
+  const vals=d.series||[],max=Math.max(1,...vals);
+  $("trend").replaceChildren(...vals.map((n,i)=>{
+    const g=document.createElement("div");g.className="bar-group";
+    const b=document.createElement("i");b.className="bar";b.style.height=`${Math.max(4,Number(n)/max*90)}%`;b.title=`${n} pageviews`;
+    const l=document.createElement("span");l.className="bar-label";l.textContent=vals.length===7?["Mon","Tue","Wed","Thu","Fri","Sat","Sun"][i]:String(i+1);
+    g.append(b,l);return g
+  }));
+  renderPages(d.pages?.[activePages]||[]);
+  const sources=d.sources||[],sourceMax=Math.max(1,...sources.map(x=>Number(x.visitors||0)));
+  $("sources").replaceChildren(...sources.map(x=>{
+    const row=document.createElement("div");row.className="source-row";
+    row.innerHTML=`<span title="${escapeHTML(x.name)}">${escapeHTML(x.name)}</span><div class="source-track"><i style="width:${Math.max(4,Number(x.visitors||0)/sourceMax*100)}%"></i></div><b>${Number(x.visitors||0).toLocaleString()}</b>`;return row
+  }));
+  const sessions=$("sessions");
+  sessions.replaceChildren(...(d.sessions||[]).map(s=>{
+    const tr=document.createElement("tr");
+    const journey=(s.paths||[]).map(p=>`<span class="session-path">${escapeHTML(p)}</span>`).join('<span class="session-arrow">›</span>');
+    tr.innerHTML=`<td><span class="session-id">${escapeHTML(s.id)}</span></td><td class="sequence">${journey||"—"}</td><td><span class="device">${escapeHTML(s.device||"Unknown")}</span></td><td><span class="time">${escapeHTML(s.time||"")}</span></td>`;return tr
+  }));
+}
+function renderPages(rows){
+  const body=$("pages");
+  if(!rows.length){body.innerHTML='<tr><td colspan="3" class="empty">No recorded visits yet.</td></tr>';return}
+  body.replaceChildren(...rows.map(x=>{
+    const tr=document.createElement("tr");tr.innerHTML=`<td class="path">${escapeHTML(x.path)}</td><td>${Number(x.views||0).toLocaleString()}</td><td>${Number(x.visitors||0).toLocaleString()}</td>`;return tr
+  }));
+}
+async function load(){
+  const endpoint=$("endpoint").value.trim().replace(/\/$/,""),key=$("adminKey").value;
+  if(!endpoint||!key){say("Enter the collector address and admin key to load live data.");return}
+  localStorage.setItem("portfolio.analytics.endpoint",endpoint);
+  sessionStorage.setItem("portfolio.analytics.adminKey",key);
+  say("Connecting to your analytics collector…");
+  try{
+    const r=await fetch(`${endpoint}/v1/stats?range=${$("range").value}d`,{headers:{"X-Analytics-Key":key},cache:"no-store"});
+    if(!r.ok)throw Error(`HTTP ${r.status}`);
+    const d=await r.json();connected=true;render(d,true);say("Connected — showing live data from your collector.");
+  }catch(e){connected=false;render(emptyData);say(`Could not load live analytics: ${e.message}. Check the collector address and key.`)}
+}
+$("connect").addEventListener("click",load);
+$("range").addEventListener("change",()=>{if(connected)load()});
+document.querySelectorAll("[data-pages]").forEach(b=>b.addEventListener("click",()=>{
+  activePages=b.dataset.pages;
+  document.querySelectorAll("[data-pages]").forEach(x=>x.classList.toggle("selected",x===b));
+  renderPages(current.pages?.[activePages]||[]);
+}));
+const endpoint=localStorage.getItem("portfolio.analytics.endpoint");if(endpoint)$("endpoint").value=endpoint;
+const key=sessionStorage.getItem("portfolio.analytics.adminKey");if(key)$("adminKey").value=key;
+render(current);
+if(endpoint&&key)load();
 })();

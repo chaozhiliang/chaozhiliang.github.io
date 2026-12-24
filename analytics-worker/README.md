@@ -15,6 +15,6 @@ The public collector accepts `POST /v1/track`. The private dashboard API is `GET
 
 The Worker only accepts dashboard requests from origins in `ALLOWED_ORIGINS`. Add any production custom domain there if the portfolio later moves to one.
 
-## Local preview
+## Dashboard
 
-The admin dashboard is at `/admin/analytics.html`. Its sample figures are labelled as preview data and are not real traffic. Enter the deployed Worker URL and dashboard key there to retrieve real analytics. The key is kept in the current browser tab's `sessionStorage` and is not committed to the repository.
+Open `/admin/analytics.html`, enter the deployed Worker URL and dashboard key, then select **Connect**. Until a collector is deployed and connected, the dashboard shows zeroes and an explicit “No live data yet” message. It never fills the page with fabricated visit counts. The key is kept in the current browser tab's `sessionStorage` and is not committed to the repository.
