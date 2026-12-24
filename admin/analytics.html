@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Website analytics | Chaozhi Liang</title>
+  <link rel="stylesheet" href="analytics.css">
+  <script defer src="analytics.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div><small>CHAOZHI LIANG / SITE ADMINISTRATION</small><h1>Website analytics</h1></div>
+    <a href="../">View website ↗</a>
+  </header>
+  <div class="shell">
+    <aside class="rail">
+      <a class="back" href="index.html">← Content manager / 内容管理</a>
+      <div class="rail-title">Analytics / 访问统计</div>
+      <p>Visitor activity for<br><strong>chaozhiliang.github.io</strong></p>
+      <div class="setup">
+        <h2>Connect data source</h2>
+        <p>The tracker sends page paths, referrer host, device type and anonymous session IDs to your own collector.</p>
+        <label for="endpoint">Collector address</label>
+        <input id="endpoint" type="url" placeholder="https://your-worker.example.workers.dev">
+        <label for="adminKey">Admin access key</label>
+        <input id="adminKey" type="password" autocomplete="off" placeholder="Stored in this tab only">
+        <button id="connect" class="primary">Connect / 连接</button>
+        <button id="preview">View design preview / 查看界面预览</button>
+        <p class="privacy">The access key is kept in this tab only. No names or raw IP addresses are collected.</p>
+      </div>
+    </aside>
+    <main>
+      <div class="heading-row">
+        <div><h2>Traffic overview</h2><p id="status" role="status" aria-live="polite">Preview data — sample figures, not real visits.</p></div>
+        <label class="range-label" for="range">Period<select id="range"><option value="7">Last 7 days</option><option value="30">Last 30 days</option></select></label>
+      </div>
+      <section class="metrics" aria-label="Traffic summary">
+        <article class="metric"><span>Visitors</span><strong id="visitors">—</strong><small>Anonymous sessions</small></article>
+        <article class="metric"><span>Pageviews</span><strong id="views">—</strong><small>Pages opened</small></article>
+        <article class="metric"><span>Pages per visit</span><strong id="perVisit">—</strong><small>Average session depth</small></article>
+        <article class="metric"><span>Top page</span><strong class="top-value" id="topPage">—</strong><small id="topPageViews">Most viewed</small></article>
+      </section>
+      <section class="panel trend-panel">
+        <div class="panel-heading"><div><h3>Visits over time</h3><p>Pageviews by day</p></div><span class="legend"><i></i> Pageviews</span></div>
+        <div id="trend" class="chart" role="img" aria-label="Pageviews by day"></div>
+      </section>
+      <div class="two-col">
+        <section class="panel">
+          <div class="panel-heading"><h3>Pages</h3><div class="tabs" role="tablist"><button class="selected" data-pages="top">Top</button><button data-pages="entry">Entry</button><button data-pages="exit">Exit</button></div></div>
+          <div class="table-wrap"><table><thead><tr><th>Page</th><th>Views</th><th>Visitors</th></tr></thead><tbody id="pages"></tbody></table></div>
+        </section>
+        <section class="panel">
+          <div class="panel-heading"><div><h3>Sources</h3><p>Where visits came from</p></div></div>
+          <div id="sources" class="source-list"></div>
+        </section>
+      </div>
+      <section class="panel sessions-panel">
+        <div class="panel-heading"><div><h3>Recent anonymous sessions</h3><p>Page sequence per session — no real-world identity</p></div></div>
+        <div class="table-wrap"><table><thead><tr><th>Session</th><th>Pages viewed</th><th>Device</th><th>Time</th></tr></thead><tbody id="sessions"></tbody></table></div>
+      </section>
+      <footer>Custom first-party analytics · Data is stored by your collector and database.</footer>
+    </main>
+  </div>
+</body>
+</html>
