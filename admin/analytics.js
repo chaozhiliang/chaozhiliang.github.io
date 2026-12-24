@@ -45,7 +45,7 @@ async function load(){
   const endpoint=$("endpoint").value.trim().replace(/\/$/,""),key=$("adminKey").value;
   if(!endpoint||!key){say("Enter the collector address and admin key to load live data.");return}
   localStorage.setItem("portfolio.analytics.endpoint",endpoint);
-  sessionStorage.setItem("portfolio.analytics.adminKey",key);
+  localStorage.setItem("portfolio.analytics.adminKey",key);
   say("Connecting to your analytics collector…");
   try{
     const r=await fetch(`${endpoint}/v1/stats?range=${encodeURIComponent($("range").value)}`,{headers:{"X-Analytics-Key":key},cache:"no-store"});
@@ -61,7 +61,7 @@ document.querySelectorAll("[data-pages]").forEach(b=>b.addEventListener("click",
   renderPages(current.pages?.[activePages]||[]);
 }));
 const endpoint=localStorage.getItem("portfolio.analytics.endpoint");if(endpoint)$("endpoint").value=endpoint;
-const key=sessionStorage.getItem("portfolio.analytics.adminKey");if(key)$("adminKey").value=key;
+const key=localStorage.getItem("portfolio.analytics.adminKey")||sessionStorage.getItem("portfolio.analytics.adminKey");if(key){localStorage.setItem("portfolio.analytics.adminKey",key);$("adminKey").value=key}
 render(current);
 if(endpoint&&key)load();
 })();
