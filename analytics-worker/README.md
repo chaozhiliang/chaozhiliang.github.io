@@ -6,7 +6,7 @@ The public collector accepts `POST /v1/track`. The private dashboard API is `GET
 
 ## Deploy
 
-The production collector for this portfolio is deployed at `https://chaozhi-portfolio-analytics.chaozhi-liang1.workers.dev` and uses the `chaozhi-portfolio-analytics` D1 database. The local `wrangler.toml` now contains that database ID and the website's collector endpoint is configured in `assets/analytics-config.js`.
+The production collector for this portfolio is deployed at `https://chaozhi-portfolio-analytics.chaozhi-liang1.workers.dev` and uses the `chaozhi-portfolio-analytics` D1 database. The local `wrangler.toml` now contains that database ID and the website's collector endpoint is configured in `assets/visitor-config.js`.
 
 The production `ADMIN_KEY` is stored as an encrypted Cloudflare Worker secret. A local copy is kept in the ignored file `analytics-worker/admin-key.txt`; never commit or share that file.
 
@@ -15,7 +15,7 @@ The production `ADMIN_KEY` is stored as an encrypted Cloudflare Worker secret. A
 3. From this folder, run `npx wrangler d1 execute chaozhi-portfolio-analytics --remote --file=schema.sql`.
 4. Set a private dashboard key with `npx wrangler secret put ADMIN_KEY`.
 5. Deploy with `npx wrangler deploy`.
-6. Copy the resulting Worker URL into `assets/analytics-config.js` as the `endpoint` value. The frontend tracker is intentionally inactive until that value is set.
+6. Copy the resulting Worker URL into `assets/visitor-config.js` as the `endpoint` value. The frontend tracker is intentionally inactive until that value is set.
 
 The Worker only accepts dashboard requests from origins in `ALLOWED_ORIGINS`. Add any production custom domain there if the portfolio later moves to one.
 
