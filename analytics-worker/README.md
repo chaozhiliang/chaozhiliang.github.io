@@ -6,6 +6,10 @@ The public collector accepts `POST /v1/track`. The private dashboard API is `GET
 
 ## Deploy
 
+The production collector for this portfolio is deployed at `https://chaozhi-portfolio-analytics.chaozhi-liang1.workers.dev` and uses the `chaozhi-portfolio-analytics` D1 database. The local `wrangler.toml` now contains that database ID and the website's collector endpoint is configured in `assets/analytics-config.js`.
+
+The production `ADMIN_KEY` is stored as an encrypted Cloudflare Worker secret. A local copy is kept in the ignored file `analytics-worker/admin-key.txt`; never commit or share that file.
+
 1. Create a Cloudflare D1 database named `chaozhi-portfolio-analytics` in your own Cloudflare account.
 2. Put the database ID in `wrangler.toml` in place of `REPLACE_WITH_D1_DATABASE_ID`.
 3. From this folder, run `npx wrangler d1 execute chaozhi-portfolio-analytics --remote --file=schema.sql`.

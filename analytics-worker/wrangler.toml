@@ -5,7 +5,7 @@ compatibility_date = "2026-12-24"
 [[d1_databases]]
 binding = "DB"
 database_name = "chaozhi-portfolio-analytics"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "e4cffd06-052e-4bee-9def-9c90b6f904b0"
 
 [vars]
 ALLOWED_ORIGINS = "https://chaozhiliang.github.io,http://127.0.0.1:4174,http://localhost:4174"
