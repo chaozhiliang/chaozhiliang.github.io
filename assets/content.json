@@ -9,7 +9,7 @@
       "zh": {
         "label": "首页",
         "title": "面向智能制造与循环制造的机器人技术",
-        "subtitle": "梁朝智 博士 | 机器人研究与工程",
+        "subtitle": "梁朝智博士｜机器人研究员与工程师",
         "intro": ""
       }
     },
@@ -23,28 +23,36 @@
         "label": "工程作品集",
         "title": "工程作品集",
         "subtitle": "机器人系统、自动化与机械设计",
-        "intro": "探索工业机器人、制造自动化及机械工程领域的代表性项目。"
+        "intro": "精选工业机器人、制造自动化及机械工程领域的代表性项目。"
       }
     },
     "research": {
-      "label": "Research",
+      "label": "Research Portfolio",
       "title": "Research",
       "subtitle": "Industrial robotics and intelligent manufacturing",
       "intro": "My research focuses on intelligent robotic manipulation and automation for complex industrial tasks, with particular emphasis on disassembly and circular manufacturing.",
       "sections": [],
       "zh": {
-        "label": "科研",
+        "label": "科研作品集",
         "title": "科研方向",
         "subtitle": "工业机器人与智能制造",
-        "intro": "我的研究聚焦于复杂工业任务中的智能机器人操作与自动化，尤其关注机器人拆解与循环制造。"
+        "intro": "研究聚焦复杂工业任务中的智能机器人操作与自动化，尤其关注机器人拆解与循环制造。"
       }
     },
     "publications": {
-      "label": "Publications & Patents",
+      "label": "Selected Achievements",
       "title": "Publications & patents",
       "subtitle": "Selected research outputs",
       "intro": "",
       "sections": [
+        {
+          "title": "Grants & Awards",
+          "text": "1. Dubai Future Solutions – Prototypes for Humanity 2026 | Selected among 100 projects for the Global Showcase | November 2026\n\n2. Innovate UK Innovation-to-Commercialisation of University Research (ICURe) — Explore | Entrepreneurial Lead | September 2026\n\n3. EPSRC Impact Acceleration Accounts (IAA) | Project 4976717 · £75K | Co-Investigator & Technical Lead | Mar 2025–Sep 2026\n\n4. Innovate UK Innovation-to-Commercialisation of University Research (ICURe) — Discover | Entrepreneurial Lead | July 2026",
+          "zh": {
+            "title": "科研资助与奖项",
+            "text": "1. Dubai Future Solutions – Prototypes for Humanity 2026｜入选全球展示的 100 个项目之一｜2026年11月\n\n2. Innovate UK 大学研究创新商业化计划（ICURe）— Explore｜创业项目负责人｜2026年9月\n\n3. EPSRC 影响力加速计划（IAA）｜项目编号 4976717 · 7.5万英镑｜共同研究者兼技术负责人｜2025年3月–2026年9月\n\n4. Innovate UK 大学研究创新商业化计划（ICURe）— Discover｜创业项目负责人｜2026年7月"
+          }
+        },
         {
           "title": "Publications",
           "text": "1. Liang, Chaozhi; Altumi, Faraj; Feng, Pengao; Parnada, Anselmo; Gbadebo, Adeyemisi; Jiang, Kaiwen; Wang, Yi; Tiwari, Ashutosh; Pham, D. T.; Wang, Yongjing. (2026). Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing. Automation, 7(6), 200. https://doi.org/10.3390/automation7060200\n\n2. Li, Rui; Liang, Chaozhi; Fox, Richard; Jonsson, Gustav; Goli, Farzaneh; Aktas, Emel; Wang, Yongjing. (2026). Towards autonomous triaging for end-of-life EV components: a critical review and diagnostic-to-decision framework. Cleaner Logistics and Supply Chain, 20, 100348. https://doi.org/10.1016/j.clscn.2026.100348\n\n3. Parnada, Anselmo; Lan, Feiying; Zhang, Ze; Castellani, Marco; Liang, Chaozhi; Law, James; Tiwari, Ashutosh; Wang, Yongjing. (2026). Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control. 2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE), 88-95. https://doi.org/10.1109/CASE69030.2026.11704305\n\n4. Lan, Feiying et al. (2026). Navigating the Control Regime Transition: Hyper-Compliant Curriculum Learning for Sub-Millimetre Robotic Assembly. IEEE Transactions on Industrial Informatics. Under review.\n\n5. Liang, Chaozhi; Pham, D. T. (2025). Robotic disassembly of permanent magnet electric motors. Royal Society Open Science, 12(3), 241590. https://doi.org/10.1098/rsos.241590\n\n6. Liang, Chaozhi; Parnada, Anselmo; Gbadebo, Adeyemisi; Altumi, Faraj; Mo, Qu; Li, Linxiao; Gomes, Ashwin Danny; Lin, Xiaoguo; Pham, Duc Truong; Wang, Yongjing. (2025). An experimental robotic cell for the disassembly of electric vehicle battery modules. Journal of Remanufacturing, 15(2-3), 381-410. https://doi.org/10.1007/s13243-025-00156-9\n\n7. Gbadebo, Adeyemisi; Altumi, Faraj; Liang, Chaozhi; Pham, D. T. (2026). Digital Twin with Model Predictive Control for Screw Unfastening by Robots. Automation, 7(1), 20. https://doi.org/10.3390/automation7010020",
@@ -58,14 +66,14 @@
           "text": "1. A type of flexible shelf\nCN202010538248.9 · Invention · May 2020\n\n2. A type of dismountable sand container\nCN202021760646.7 · June 2020\n\n3. A type of backpack transport robot\nCN202023334666.0 · June 2020\n\n4. A type of parallel suspension system on backpack transport robot\nCN202010448243.7 · Invention · September 2020\n\n5. A type of parallel suspension system on backpack transport robot\nCN202020266361.1 · September 2020\n\n6. A type of single steering wheel on transport robot\nCN202011626633.5 · Invention · September 2020\n\n7. A type of single steering wheel on transport robot\nCN202030769917.4 · Appearance · September 2020\n\n8. A type of chassis with hydraulic suspension system\nCN202110228744.9 · Invention · November 2020\n\n9. A type of mechanism of adaptive adhesive sprayer\nCN202110181087.7 · Invention · December 2020\n\n10. A type of automatic welding assembling line\nCN202210980855.X · Invention · April 2022\n\n11. A casing removal tool\nWO2025172717 · February 2025",
           "zh": {
             "title": "专利",
-            "text": "1. 柔性货架\nCN202010538248.9 · 发明 · 2020年5月\n\n2. 可拆卸砂料储存装置\nCN202021760646.7 · 2020年6月\n\n3. 背负式运输机器人\nCN202023334666.0 · 2020年6月\n\n4. 背负式运输机器人并联悬架系统\nCN202010448243.7 · 发明 · 2020年9月\n\n5. 背负式运输机器人并联悬架系统\nCN202020266361.1 · 2020年9月\n\n6. 运输机器人单转向轮\nCN202011626633.5 · 发明 · 2020年9月\n\n7. 运输机器人单转向轮\nCN202030769917.4 · 外观设计 · 2020年9月\n\n8. 带液压悬架系统的底盘\nCN202110228744.9 · 发明 · 2020年11月\n\n9. 自适应喷胶机构\nCN202110181087.7 · 发明 · 2020年12月\n\n10. 自动焊接装配生产线\nCN202210980855.X · 发明 · 2022年4月\n\n11. 外壳拆卸工具\nWO2025172717 · 2025年2月"
+            "text": "1. 柔性货架\nCN202010538248.9 · 发明 · 2020年5月\n\n2. 可拆卸砂料储存装置\nCN202021760646.7 · 2020年6月\n\n3. 背负式运输机器人\nCN202023334666.0 · 2020年6月\n\n4. 背负式运输机器人并联悬架系统\nCN202010448243.7 · 发明 · 2020年9月\n\n5. 背负式运输机器人并联悬架系统\nCN202020266361.1 · 2020年9月\n\n6. 运输机器人单转向轮\nCN202011626633.5 · 发明 · 2020年9月\n\n7. 运输机器人单转向轮\nCN202030769917.4 · 外观设计 · 2020年9月\n\n8. 带液压悬架系统的底盘\nCN202110228744.9 · 发明 · 2020年11月\n\n9. 自适应喷胶机构\nCN202110181087.7 · 发明 · 2020年12月\n\n10. 自动焊接生产线\nCN202210980855.X · 发明 · 2022年4月\n\n11. 外壳拆卸工具\nWO2025172717 · 2025年2月"
           }
         }
       ],
       "zh": {
-        "label": "论文与专利",
-        "title": "论文与专利",
-        "subtitle": "代表性科研成果",
+        "label": "代表成果",
+        "title": "代表成果",
+        "subtitle": "科研资助、奖项、论文与专利",
         "intro": ""
       }
     },
@@ -118,8 +126,8 @@
           "linkLabel": "",
           "image": "",
           "zh": {
-            "title": "EPSRC 影响力加速项目",
-            "text": "7.5万英镑 | 共同研究人员及技术负责人 | 2025.03–2026.09。",
+            "title": "EPSRC 影响力加速计划（IAA）",
+            "text": "7.5 万英镑｜共同研究者与技术负责人｜2025.03–2026.09。",
             "linkLabel": ""
           }
         },
@@ -140,7 +148,7 @@
         "label": "技术商业化",
         "title": "技术商业化",
         "subtitle": "从科研原型到工业应用",
-        "intro": "通过市场调研、原型开发与技术转移，将学术机器人研究与实际工业需求相结合。"
+        "intro": "通过市场调研、原型开发和技术转移，推动机器人研究成果与实际产业需求对接。"
       }
     },
     "contact": {
@@ -169,7 +177,7 @@
           "image": "",
           "zh": {
             "title": "个人简历",
-            "text": "公开版简历及经核实的职业联系方式将另行补充。",
+            "text": "公开版简历与职业联系信息将另行发布。",
             "linkLabel": ""
           }
         },
@@ -237,7 +245,7 @@
       "zh": {
         "label": "简历与联系",
         "title": "简历与联系",
-        "subtitle": "研究员 · 英国伯明翰大学",
+        "subtitle": "研究员｜英国伯明翰大学",
         "intro": ""
       }
     }
@@ -252,7 +260,7 @@
       "category": "Robotics",
       "zh": {
         "title": "电动汽车电池拆解",
-        "text": "受损或发生泄漏的退役电动汽车电池模组具有拆解风险，既威胁操作人员安全，也增加了回收难度。这套机器人工作站将关键拆解步骤自动化，并集成安全系统。定制夹具与工具、机器人程序、气动和电气系统，以及基于 Beckhoff 的安全控制共同协调拆解流程。原型测试评估了其处理时间和预计运行成本，并与人工拆解进行比较。",
+        "text": "受损或泄漏的退役电动汽车电池模组在拆解过程中存在安全风险，可能危及操作人员，也会增加材料回收难度。该机器人工作站集成安全防护系统，可自动完成关键拆解步骤。定制夹具与工具、机器人控制程序、气动与电气系统，以及基于 Beckhoff 的安全控制系统共同实现拆解流程自动化。原型测试比较了机器人拆解与人工拆解的处理时间及预计运行成本。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -269,7 +277,7 @@
       "category": "Robotics",
       "zh": {
         "title": "永磁电机拆解",
-        "text": "退役永磁电机含有稀土磁体、铜、铝和钢等有价值材料，但强磁力和紧密装配的零部件会增加拆解难度。这套一体化机器人工作站采用双机器人、定制夹具和专用工具回收关键零部件。抽取过程考虑了磁力影响，旨在支持更安全地拆卸转子、轴承和铜线圈；模块化架构则便于适配不同电机设计。",
+        "text": "退役永磁电机含有稀土永磁体、铜、铝和钢等可回收材料，但强磁力及紧密装配结构增加了拆解难度。该机器人工作站采用双机器人、定制夹具和专用工具回收关键部件。转子抽取方案充分考虑磁力影响，以支持更安全地拆卸转子、轴承和铜线圈；模块化设计可适配不同电机型号。",
         "linkLabel": "",
         "category": "机器人技术"
       },
@@ -286,7 +294,7 @@
       "period": "Fundamental research · Sep 2021–Apr 2024",
       "zh": {
         "title": "磁力建模",
-        "text": "转子穿过定子时磁力会不断变化，使受控、居中的转子抽取更难实现，也给操作安全带来挑战。本研究将磁动势建模与有限元分析相结合，预测抽取过程中磁场和磁力的变化，并通过实验结果验证模型。该框架可支持更安全的转子拆卸方案规划，并可适配不同电机几何结构、材料和机器人拆解任务。",
+        "text": "转子从定子中抽出时，磁力随位置而变，给沿中心路径平稳抽取转子和保障操作安全带来挑战。本研究结合磁动势模型与有限元分析，预测抽取过程中的磁场和磁力变化，并通过实验验证模型。该框架可帮助制定更安全的转子抽取方案，也可推广至不同电机结构、材料和机器人拆解任务。",
         "linkLabel": "永磁电机机器人拆解",
         "category": "基础研究",
         "period": "基础研究 · 2021 年 9 月–2024 年 4 月"
@@ -327,7 +335,7 @@
       "period": "Fundamental research · Sep 2023–May 2024",
       "zh": {
         "title": "机器人切割",
-        "text": "回收工件的材料和几何形状可能各不相同，因此难以预先设定合适的切割参数。这种力反馈方法无需预先掌握材料特性，即可实时调整切割速度。当切削力较低时，控制器以受控步进提高进给速度；当切削力达到设定上限时，则恢复预设速度。系统在整个周期内持续更新工具位置和切削深度，以支持对不同工件进行稳定切割。",
+        "text": "回收工件在材料和几何形状上存在差异，难以预先设定合适的切割参数。该力反馈控制方法无需预先获知材料特性，即可实时调节切割速度。切削力较低时，控制器按设定步长逐步提高进给速度；当切削力达到上限时，速度回到预设值。系统在整个切割周期内持续更新刀具位置和切削深度，以适应不同工件并保持切割稳定。",
         "linkLabel": "",
         "category": "基础研究",
         "period": "基础研究 · 2023 年 9 月–2024 年 5 月"
@@ -372,9 +380,9 @@
       "period": "Feb 2020–Sep 2020",
       "zh": {
         "title": "回收硅钢片自动焊接与收卷生产线",
-        "text": "变压器铁芯中的回收硅钢片可以重新利用，但硅钢片尺寸和位置的变化增加了自动化处理难度。这条 15 米生产线集成清理、整平、焊接和收卷工序，将回收硅钢片加工成可再利用的卷材。生产线焊接成功率约为 99%，日产量约两吨；据报告，运行四年来未发生重大故障。",
+        "text": "变压器铁芯中的旧硅钢片可回收再利用，但板材尺寸与摆放位置不一，增加了自动化加工难度。这条长 15 米的生产线集成清理、整平、焊接和收卷工序，将回收硅钢片加工成可重复使用的卷材。焊接成功率约 99%，日产量约 2 吨；据项目资料，生产线连续运行四年未发生重大故障。",
         "linkLabel": "",
-        "category": "装配生产线",
+        "category": "生产线",
         "period": "机械设计 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "welding",
@@ -390,11 +398,11 @@
       "category": "Transportation robotics",
       "period": "Pilot finished · Feb 2020–Sep 2020",
       "zh": {
-        "title": "建筑工地长物料运输机器人",
-        "text": "在建筑工地运输管道、门窗框等长尺寸物料具有挑战性，散落的砖块和碎石还可能影响移动机器人的稳定性。这款底盘面向长尺寸、大体积物料运输设计，并考虑了不平整地面的作业需求。多边形连杆机构协调成对车轮同步反向运动，以支持越障、跨缝和爬坡。设计提供液压和机械连杆两种方案。",
+        "title": "建筑工地长件运输机器人",
+        "text": "建筑工地常需运输管材、门窗框等长条形或大体积物料，散落的砖块和碎石也会影响机器人行驶稳定性。该底盘针对长物料和大件货物运输设计，并适应不平整地面。多边形连杆机构使成对车轮同步反向运动，帮助机器人越障、跨越缝隙和爬坡。底盘提供液压与机械连杆两种方案。",
         "linkLabel": "",
         "category": "运输机器人",
-        "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
+        "period": "试点已完成 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "construction",
       "media": [],
@@ -411,10 +419,10 @@
       "period": "Pilot finished · Feb 2020–Sep 2020",
       "zh": {
         "title": "自动化砂料储存装置",
-        "text": "传统焊接式砂料储存装置体积大、重量高，难以在不同作业区域之间转运。这项专利的模块化设计将支撑框架与相互连接的储料仓模块、独立进出料口和进料口上方的过滤组件结合起来，旨在提升装置的转运便利性，并可与物流机器人配合实现自动上下料。",
+        "text": "传统焊接式砂料储仓体积大、重量重，难以在不同作业区域间转运。该专利提出一种模块化储料装置，由支撑框架、可拼接的储料单元、专用进料口与出料口，以及进料口上方的过滤组件构成。模块化设计便于转运，并可与物流机器人配合，实现自动装料和卸料。",
         "linkLabel": "CN212830447U",
         "category": "机器人配套设备",
-        "period": "试点完成 · 2020 年 2 月–2020 年 9 月"
+        "period": "试点已完成 · 2020 年 2 月–2020 年 9 月"
       },
       "id": "automated-sand-container",
       "viewOrder": ["cad", "image"],
@@ -424,17 +432,17 @@
         {
           "value": "TRL 9",
           "label": "Construction-site testing",
-          "zh": {"label": "施工现场验证"}
+          "zh": {"label": "施工现场测试"}
         },
         {
           "value": "2 t",
           "label": "Sand load capacity",
-          "zh": {"label": "砂料装载能力"}
+          "zh": {"value": "2 吨", "label": "砂料装载量"}
         },
         {
           "value": "Auto-load",
           "label": "Transport robots",
-          "zh": {"value": "自动装载", "label": "运输机器人"}
+          "zh": {"value": "自动装料", "label": "运输机器人"}
         }
       ],
       "media": [
@@ -462,10 +470,10 @@
       "period": "Pilot finished · Feb 2020–Dec 2020",
       "zh": {
         "title": "通用物流机器人",
-        "text": "建筑工地的房间和狭窄通道转向空间有限，可能影响托盘物料的移动。这款物流机器人面向受限空间作业设计，可原地旋转 360°，并配合托盘搬运物料。2D 相机辅助定位，以支持自动上下料。",
+        "text": "建筑工地室内空间和狭窄通道往往转弯空间有限，给托盘货物搬运带来不便。该物流机器人可在狭小空间内原地 360° 转向，并与托盘配合搬运货物。二维相机辅助定位，支持自动上下料。",
         "linkLabel": "CN306478004",
         "category": "运输机器人",
-        "period": "试点完成 · 2020 年 2 月–2020 年 12 月"
+        "period": "试点已完成 · 2020 年 2 月–2020 年 12 月"
       },
       "id": "general-logistics-robot",
       "viewOrder": ["cad", "image"],
@@ -480,7 +488,7 @@
         {
           "value": "300 kg+",
           "label": "Payload capacity",
-          "zh": {"label": "载荷能力"}
+          "zh": {"value": "300 公斤以上", "label": "载荷能力"}
         }
       ],
       "media": [
@@ -499,4 +507,3 @@
     }
   ]
 }
-

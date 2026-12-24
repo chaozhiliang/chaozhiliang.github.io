@@ -1,5 +1,5 @@
 const lang = document.documentElement.lang.startsWith('zh') ? 'zh' : 'en';
-const displayName = lang === 'zh' ? '梁朝智' : 'Chaozhi Liang';
+const displayName = lang === 'zh' ? '梁朝智博士' : 'Chaozhi Liang, PhD';
 
 document.querySelectorAll('[data-en][data-zh]').forEach(el => {
   el.textContent = el.dataset[lang];

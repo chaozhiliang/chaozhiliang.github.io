@@ -24,13 +24,19 @@
   const labels = {
     'index.html': ['Home', '首页'],
     'engineering.html': ['Engineering Portfolio', '工程作品集'],
-    'research.html': ['Research', '科研'],
-    'publications.html': ['Publications & Patents', '出版物与专利'],
+    'research.html': ['Research Portfolio', '科研作品集'],
+    'publications.html': ['Selected Achievements', '代表成果'],
     'commercialisation.html': ['Commercialisation', '技术商业化']
   };
   const aside = document.querySelector('aside');
   const brand = aside.querySelector('.brand');
-  if (brand) brand.textContent = displayName;
+  if (brand) {
+    brand.textContent = lang === 'zh' ? '梁朝智博士' : 'Chaozhi Liang, PhD';
+    const role = document.createElement('div');
+    role.className = 'brand-role';
+    role.textContent = lang === 'zh' ? '机器人研究员与工程师' : 'Robotics Researcher & Engineer';
+    brand.after(role);
+  }
   const pageHeader = document.querySelector('main > header');
   if (pageHeader && lang === 'zh') pageHeader.textContent = '梁朝智 · 机器人与智能制造';
   const footer = document.querySelector('main > footer');
@@ -47,14 +53,19 @@
 
   const socials = document.createElement('div');
   socials.className = 'sidebar-socials';
-  for (const [label, href] of [
-    ['LinkedIn', 'https://uk.linkedin.com/in/chaozhi-liang-72a4b8150'],
-    ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ'],
-    [lang === 'zh' ? '邮箱' : 'Email', 'mailto:chaozhi.liang1@gmail.com']
+  for (const [label, href, iconText] of [
+    ['LinkedIn', 'https://uk.linkedin.com/in/chaozhi-liang-72a4b8150', 'in'],
+    ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ', 'RG'],
+    [lang === 'zh' ? '邮箱' : 'Email', 'mailto:chaozhi.liang1@gmail.com', '✉']
   ]) {
-    if (socials.childNodes.length) socials.append(' · ');
     const link = document.createElement('a');
-    link.textContent = label;
+    const icon = document.createElement('span');
+    icon.className = 'social-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = iconText;
+    const text = document.createElement('span');
+    text.textContent = label;
+    link.append(icon, text);
     link.href = href;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
@@ -96,14 +107,34 @@
       card.hidden = filter.value !== 'All' && card.dataset.category !== filter.value;
     }));
 
-
   if (lang === 'zh' && document.body?.classList.contains('publications-page')) {
-    const sections = [...document.querySelectorAll('main .content-section')];
-    if (sections[0]?.querySelector('h2')) sections[0].querySelector('h2').textContent = '论文';
-    if (sections[1]?.querySelector('h2')) sections[1].querySelector('h2').textContent = '专利';
+    const grantsAwards = document.querySelector('#grants-awards');
+    const publications = document.querySelector('#publications');
+    const patents = document.querySelector('#patents');
+    if (grantsAwards?.querySelector('h2')) grantsAwards.querySelector('h2').textContent = '科研资助与奖项';
+    if (publications?.querySelector('h2')) publications.querySelector('h2').textContent = '论文';
+    if (patents?.querySelector('h2')) patents.querySelector('h2').textContent = '专利';
+    const grantAwardTitles = [
+      'Dubai Future Solutions — Prototypes for Humanity 2026',
+      'Innovate UK 大学研究创新商业化计划（ICURe）— Explore',
+      'EPSRC 影响力加速计划（IAA）',
+      'Innovate UK 大学研究创新商业化计划（ICURe）— Discover'
+    ];
+    const grantAwardDetails = [
+      '入选全球展示的 100 个项目之一 · 2026年11月',
+      '创业负责人 · 2026年9月',
+      '项目编号 4976717 · 7.5 万英镑 · 共同研究者兼技术负责人 · 2025年3月–2026年9月',
+      '创业负责人 · 2026年7月'
+    ];
+    [...(grantsAwards?.querySelectorAll('article') || [])].forEach((article, index) => {
+      const title = article.querySelector('h3 strong');
+      const detail = article.querySelector('p');
+      if (title && grantAwardTitles[index]) title.textContent = grantAwardTitles[index];
+      if (detail && grantAwardDetails[index]) detail.textContent = grantAwardDetails[index];
+    });
     const patentTitles = [
       '外壳拆卸工具',
-      '自动焊接装配生产线',
+      '自动焊接生产线',
       '自适应喷胶机构',
       '带液压悬架系统的底盘',
       '运输机器人单转向轮',
@@ -127,7 +158,7 @@
       'CN202021760646.7 · 2020年6月',
       'CN202010538248.9 · 2020年5月'
     ];
-    [...(sections[1]?.querySelectorAll('article') || [])].forEach((article, index) => {
+    [...(patents?.querySelectorAll('article') || [])].forEach((article, index) => {
       const title = article.querySelector('h3 strong');
       const date = article.querySelector('p');
       if (title && patentTitles[index]) title.textContent = patentTitles[index];
@@ -144,18 +175,19 @@
     newsHeading.textContent = '最新消息';
     const news = [...main.querySelectorAll('section article')];
     const copy = [
-      '《Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing》发表于《Automation》期刊，7(6)，200。',
-      '入选 2026 Dubai Future Solutions – Prototypes for Humanity 全球展示的 100 个项目。',
+      '论文《Robotic Disassembly of a Permanent-Magnet Motor for Component Recovery and Remanufacturing》发表于《Automation》（第 7 卷第 6 期，文章编号 200）。',
+      '入选 Dubai Future Solutions – Prototypes for Humanity 2026 全球展示，成为 100 个入选项目之一。',
       '《Disturbance-Augmented Simulations for Improved Sim-to-Real Transfer of Compliant Reinforcement Learning-Based Robotic Control》发表于 IEEE CASE 2026。'
     ];
-    const links = ['阅读论文 →', '探索技术商业化 →', '查看论文 →'];
+    const links = ['阅读论文 →', '了解更多 →', '查看论文 →'];
     news.forEach((article, index) => {
       if (article.querySelector('p') && copy[index]) article.querySelector('p').textContent = copy[index];
       if (article.querySelector('a') && links[index]) article.querySelector('a').textContent = links[index];
     });
   }
+
   const intro = main.querySelector('.intro');
-  if (intro) { intro.textContent = ''; intro.hidden = true; }
+  if (intro && lang === 'zh') intro.textContent = '工作涵盖循环制造、机器人拆解、工业自动化和施工现场物流，涉及基础研究、市场调研、产品开发、系统验证及客户交付，致力于将客户需求转化为可部署的机器人解决方案。';
   const video = document.createElement('video');
   video.className = 'home-hero-video';
   video.autoplay = video.muted = video.playsInline = video.loop = true;
@@ -167,7 +199,7 @@
   const heading = document.createElement('h1');
   heading.textContent = title;
   overlay.append(heading);
+  if (intro) overlay.append(intro);
   hero.append(video, overlay);
   main.prepend(hero);
 })();
-
