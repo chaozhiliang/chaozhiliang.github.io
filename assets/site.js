@@ -50,7 +50,7 @@
   for (const [label, href] of [
     ['LinkedIn', 'https://uk.linkedin.com/in/chaozhi-liang-72a4b8150'],
     ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ'],
-    [lang === 'zh' ? '邮箱' : 'Email', 'https://mail.google.com/mail/?view=cm&fs=1&to=chaozhi.liang1@gmail.com']
+    [lang === 'zh' ? '邮箱' : 'Email', 'mailto:chaozhi.liang1@gmail.com']
   ]) {
     if (socials.childNodes.length) socials.append(' · ');
     const link = document.createElement('a');
