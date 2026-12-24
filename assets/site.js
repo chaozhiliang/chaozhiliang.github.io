@@ -96,10 +96,6 @@
       card.hidden = filter.value !== 'All' && card.dataset.category !== filter.value;
     }));
 
-  document.querySelectorAll('a[href*="patents.google.com/?q=("]').forEach(link => {
-    const number = link.href.match(/q=\(([^)]+)\)/)?.[1];
-    if (number) link.href = `https://patents.google.com/patent/${number}/en`;
-  });
 
   if (lang === 'zh' && document.body?.classList.contains('publications-page')) {
     const sections = [...document.querySelectorAll('main .content-section')];
