@@ -12,11 +12,13 @@ function render(d,live=false){
   $("perVisit").textContent=live?Number(d.summary?.pagesPerVisit||0).toFixed(1):"—";
   $("topPage").textContent=live?(d.topPage||"—"):"—";
   $("topPageViews").textContent=live?`${Number(d.topPageViews||0).toLocaleString()} views`:"Waiting for live data";
-  const vals=d.series||[],max=Math.max(1,...vals);
-  $("trend").replaceChildren(...vals.map((n,i)=>{
+  const vals=d.series||[],labels=d.seriesLabels||[],max=Math.max(1,...vals),chart=$("trend");
+  chart.classList.toggle("dense",vals.length>30);
+  chart.replaceChildren(...vals.map((n,i)=>{
     const g=document.createElement("div");g.className="bar-group";
     const b=document.createElement("i");b.className="bar";b.style.height=`${Math.max(4,Number(n)/max*90)}%`;b.title=`${n} pageviews`;
-    const l=document.createElement("span");l.className="bar-label";l.textContent=vals.length===7?["Mon","Tue","Wed","Thu","Fri","Sat","Sun"][i]:String(i+1);
+    const l=document.createElement("span");l.className="bar-label";l.textContent=vals.length>18&&i%Math.ceil(vals.length/12)!==0?"":(labels[i]||String(i+1));
+    g.title=labels[i]||String(i+1);
     g.append(b,l);return g
   }));
   renderPages(d.pages?.[activePages]||[]);
@@ -46,7 +48,7 @@ async function load(){
   sessionStorage.setItem("portfolio.analytics.adminKey",key);
   say("Connecting to your analytics collector…");
   try{
-    const r=await fetch(`${endpoint}/v1/stats?range=${$("range").value}d`,{headers:{"X-Analytics-Key":key},cache:"no-store"});
+    const r=await fetch(`${endpoint}/v1/stats?range=${encodeURIComponent($("range").value)}`,{headers:{"X-Analytics-Key":key},cache:"no-store"});
     if(!r.ok)throw Error(`HTTP ${r.status}`);
     const d=await r.json();connected=true;render(d,true);say("Connected — showing live data from your collector.");
   }catch(e){connected=false;render(emptyData);say(`Could not load live analytics: ${e.message}. Check the collector address and key.`)}
