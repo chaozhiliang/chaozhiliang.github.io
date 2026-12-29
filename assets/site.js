@@ -55,7 +55,7 @@
   socials.className = 'sidebar-socials';
   for (const [label, href, iconText] of [
     ['LinkedIn', 'https://uk.linkedin.com/in/chaozhi-liang-72a4b8150', 'in'],
-    ['ResearchGate', 'https://www.researchgate.net/profile/Chaozhi-Liang-3/research?_tp=eyJjb250ZXh0Ijp7InBhZ2UiOiJwcm9maWxlIiwicHJldmlvdXNQYWdlIjoiaG9tZSJ9fQ', 'RG'],
+    ['Google Scholar', 'https://scholar.google.com/citations?user=5rQgCHEAAAAJ&utm_source=chatgpt.com', 'GS'],
     [lang === 'zh' ? '邮箱' : 'Email', 'mailto:chaozhi.liang1@gmail.com', '✉']
   ]) {
     const link = document.createElement('a');

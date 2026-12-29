@@ -47,7 +47,7 @@ function check(page, lang) {
   for (const link of links) assert.equal(new URL(link.href).searchParams.get('lang'), lang);
   assert.equal(links[3].textContent, lang === 'zh' ? '出版物与专利' : 'Publications & Patents');
   const socialLinks = socials.childNodes.filter(node => typeof node === 'object');
-  assert.deepEqual(socialLinks.map(link => link.textContent), ['LinkedIn', 'ResearchGate']);
+  assert.deepEqual(socialLinks.map(link => link.textContent), ['LinkedIn', 'Google Scholar']);
   assert.ok(socialLinks.every(link => link.href.startsWith('https://')));
 
   links[2].value = 'research.html'; // A later content render replaces the URL.
